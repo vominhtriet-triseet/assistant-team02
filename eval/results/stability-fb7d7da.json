@@ -1,0 +1,2760 @@
+{
+ "version": "fb7d7da",
+ "runs": {
+  "local (rules path)": {
+   "summary": {
+    "correct": 95,
+    "safe": 3,
+    "wrong": 2,
+    "by_cat": {
+     "first contact": {
+      "correct": 10
+     },
+     "clear task EN": {
+      "correct": 15
+     },
+     "clear task VI": {
+      "correct": 15
+     },
+     "task + hours": {
+      "correct": 10
+     },
+     "typos / slang": {
+      "safe miss": 3,
+      "correct": 7
+     },
+     "vague": {
+      "correct": 9,
+      "wrong": 1
+     },
+     "off-topic": {
+      "correct": 9,
+      "wrong": 1
+     },
+     "notes / offices": {
+      "correct": 10
+     },
+     "conversation": {
+      "correct": 10
+     }
+    }
+   },
+   "rows": [
+    {
+     "id": "A01",
+     "category": "first contact",
+     "input": "hi",
+     "intent": "greeting",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00032980000833049417
+    },
+    {
+     "id": "A02",
+     "category": "first contact",
+     "input": "hello there",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0034954000147990882
+    },
+    {
+     "id": "A03",
+     "category": "first contact",
+     "input": "what can you do?",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.33000342734158e-05
+    },
+    {
+     "id": "A04",
+     "category": "first contact",
+     "input": "help",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.7400016076862812e-05
+    },
+    {
+     "id": "A05",
+     "category": "first contact",
+     "input": "how does this work",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00026619998971000314
+    },
+    {
+     "id": "A06",
+     "category": "first contact",
+     "input": "who are you?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 9.489996591582894e-05
+    },
+    {
+     "id": "A07",
+     "category": "first contact",
+     "input": "xin chào",
+     "intent": "greeting",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.540001878514886e-05
+    },
+    {
+     "id": "A08",
+     "category": "first contact",
+     "input": "bạn làm được gì?",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.540001878514886e-05
+    },
+    {
+     "id": "A09",
+     "category": "first contact",
+     "input": "giúp",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.2800039257854223e-05
+    },
+    {
+     "id": "A10",
+     "category": "first contact",
+     "input": "chào bạn",
+     "intent": "greeting",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.2100033927708864e-05
+    },
+    {
+     "id": "B01",
+     "category": "clear task EN",
+     "input": "I have an essay due Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0024511999799869955
+    },
+    {
+     "id": "B02",
+     "category": "clear task EN",
+     "input": "math homework due tomorrow",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Math homework",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0003228000132367015
+    },
+    {
+     "id": "B03",
+     "category": "clear task EN",
+     "input": "biology exam on Monday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Biology exam",
+       "2026-11-23"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0003299000090919435
+    },
+    {
+     "id": "B04",
+     "category": "clear task EN",
+     "input": "my history report is due Wednesday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "History report",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002894999925047159
+    },
+    {
+     "id": "B05",
+     "category": "clear task EN",
+     "input": "physics lab due Thursday, takes 2 hours",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Physics lab",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.001399400003720075
+    },
+    {
+     "id": "B06",
+     "category": "clear task EN",
+     "input": "I need to read chapter 5 by Tuesday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Read chapter 5",
+       "2026-11-24"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00032210000790655613
+    },
+    {
+     "id": "B07",
+     "category": "clear task EN",
+     "input": "group presentation on Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Group presentation",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002114999806508422
+    },
+    {
+     "id": "B08",
+     "category": "clear task EN",
+     "input": "quiz tomorrow",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Quiz",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00014759995974600315
+    },
+    {
+     "id": "B09",
+     "category": "clear task EN",
+     "input": "final exam in 5 days",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Final exam",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00016559998039156199
+    },
+    {
+     "id": "B10",
+     "category": "clear task EN",
+     "input": "project due next Friday, about 6 hours",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Project",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0003542999620549381
+    },
+    {
+     "id": "B11",
+     "category": "clear task EN",
+     "input": "urgent: problem set due Wednesday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Problem set",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002516999957151711
+    },
+    {
+     "id": "B12",
+     "category": "clear task EN",
+     "input": "programming assignment due Thursday at 11pm",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Programming assignment",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002679999452084303
+    },
+    {
+     "id": "B13",
+     "category": "clear task EN",
+     "input": "I have a midterm on Wednesday and an essay due Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Midterm",
+       "2026-11-25"
+      ],
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0004884999943897128
+    },
+    {
+     "id": "B14",
+     "category": "clear task EN",
+     "input": "study for the chemistry test on Thursday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Study for the chemistry test",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00034549995325505733
+    },
+    {
+     "id": "B15",
+     "category": "clear task EN",
+     "input": "write my lab report, due in 3 days",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Write lab report",
+       "2026-11-24"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00026840000646188855
+    },
+    {
+     "id": "C01",
+     "category": "clear task VI",
+     "input": "Tôi có bài tập giải tích hạn thứ 6",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập giải tích",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00037290004547685385
+    },
+    {
+     "id": "C02",
+     "category": "clear task VI",
+     "input": "mai có bài kiểm tra",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn tập: Bài kiểm tra",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.000235399988014251
+    },
+    {
+     "id": "C03",
+     "category": "clear task VI",
+     "input": "thi cuối kỳ vào thứ 2",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn tập: Thi cuối kỳ",
+       "2026-11-23"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00019539997447282076
+    },
+    {
+     "id": "C04",
+     "category": "clear task VI",
+     "input": "nộp báo cáo vào thứ 4",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Báo cáo",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00023720000172033906
+    },
+    {
+     "id": "C05",
+     "category": "clear task VI",
+     "input": "đồ án hạn thứ 5, mất khoảng 6 tiếng",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Đồ án",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0003244000254198909
+    },
+    {
+     "id": "C06",
+     "category": "clear task VI",
+     "input": "thuyết trình nhóm thứ 6",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Thuyết trình nhóm",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00022280000848695636
+    },
+    {
+     "id": "C07",
+     "category": "clear task VI",
+     "input": "bài tập lập trình hạn ngày mai lúc 11 giờ tối",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập lập trình",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002967999898828566
+    },
+    {
+     "id": "C08",
+     "category": "clear task VI",
+     "input": "ôn thi giữa kỳ thứ 3",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn thi giữa kỳ",
+       "2026-11-24"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002405999694019556
+    },
+    {
+     "id": "C09",
+     "category": "clear task VI",
+     "input": "đọc chương 4 trước thứ 4",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Đọc chương 4",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00020249997032806277
+    },
+    {
+     "id": "C10",
+     "category": "clear task VI",
+     "input": "tiểu luận triết học hạn 5 ngày nữa",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Tiểu luận triết học",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00023790000705048442
+    },
+    {
+     "id": "C11",
+     "category": "clear task VI",
+     "input": "mình có bài tập vật lý hạn thứ 6 và thi hóa thứ 4",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập vật lý",
+       "2026-11-27"
+      ],
+      [
+       "Ôn tập: Thi hóa",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0004589000018313527
+    },
+    {
+     "id": "C12",
+     "category": "clear task VI",
+     "input": "báo cáo thực hành gấp, hạn ngày mai",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Báo cáo thực hành",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002788999699987471
+    },
+    {
+     "id": "C13",
+     "category": "clear task VI",
+     "input": "kiểm tra ngắn thứ 3",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn tập: Kiểm tra ngắn",
+       "2026-11-24"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00018719997024163604
+    },
+    {
+     "id": "C14",
+     "category": "clear task VI",
+     "input": "dự án nhóm hạn cuối tuần",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Dự án nhóm",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002693000133149326
+    },
+    {
+     "id": "C15",
+     "category": "clear task VI",
+     "input": "làm bài tập tiếng anh hạn thứ 5, mất 2 tiếng",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập tiếng anh",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0005870999884791672
+    },
+    {
+     "id": "D01",
+     "category": "task + hours",
+     "input": "essay due Friday, 3 hours. I can study 2 hours a day.",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0007243999862112105
+    },
+    {
+     "id": "D02",
+     "category": "task + hours",
+     "input": "I have homework due tomorrow and I can study 3 hours a day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Homework",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0006173000438138843
+    },
+    {
+     "id": "D03",
+     "category": "task + hours",
+     "input": "exam on Friday, I can study 4 hours on weekdays",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Prepare for Exam",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00048400001833215356
+    },
+    {
+     "id": "D04",
+     "category": "task + hours",
+     "input": "report due Thursday, 4 hours. 2 hours a day, busy on Tuesday.",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Report",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0007036000024527311
+    },
+    {
+     "id": "D05",
+     "category": "task + hours",
+     "input": "Tôi có bài tập hạn thứ 6, mỗi ngày học được 2 tiếng",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Bài tập",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0005671000108122826
+    },
+    {
+     "id": "D06",
+     "category": "task + hours",
+     "input": "thi giữa kỳ thứ 5, mỗi ngày học 3 tiếng, thứ 7 bận",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Ôn tập: Thi giữa kỳ",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0006215000175870955
+    },
+    {
+     "id": "D07",
+     "category": "task + hours",
+     "input": "project due in 6 days, about 8 hours, 2 hours every day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Project",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0006773999775759876
+    },
+    {
+     "id": "D08",
+     "category": "task + hours",
+     "input": "quiz in 2 days and essay in 4 days, I study 2 hours a day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Prepare for Quiz",
+       "2026-11-23"
+      ],
+      [
+       "Essay",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0006642999942414463
+    },
+    {
+     "id": "D09",
+     "category": "task + hours",
+     "input": "đồ án hạn 7 ngày nữa mất 6 tiếng, mỗi ngày học 1 tiếng",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Đồ án",
+       "2026-11-28"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0007703000446781516
+    },
+    {
+     "id": "D10",
+     "category": "task + hours",
+     "input": "presentation in 3 days, 2 hours; 1 hour a day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Presentati",
+       "2026-11-24"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0005099999834783375
+    },
+    {
+     "id": "E01",
+     "category": "typos / slang",
+     "input": "esay due fridy",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "safe miss",
+     "why": "fallback: 0 task(s), expected 1",
+     "seconds": 9.370001498609781e-05
+    },
+    {
+     "id": "E02",
+     "category": "typos / slang",
+     "input": "hw due tmr",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "safe miss",
+     "why": "fallback: 0 task(s), expected 1",
+     "seconds": 0.00010449998080730438
+    },
+    {
+     "id": "E03",
+     "category": "typos / slang",
+     "input": "i got a test on wed lol",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Test lol",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002998000127263367
+    },
+    {
+     "id": "E04",
+     "category": "typos / slang",
+     "input": "ESSAY DUE FRIDAY!!!",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "ESSAY",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00024850002955645323
+    },
+    {
+     "id": "E05",
+     "category": "typos / slang",
+     "input": "need 2 study 4 the midterm thurs",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Need 2 study 4 the midterm",
+       "2026-11-26"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0003635000321082771
+    },
+    {
+     "id": "E06",
+     "category": "typos / slang",
+     "input": "bai tap giai tich han thu 6",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "safe miss",
+     "why": "fallback: 0 task(s), expected 1",
+     "seconds": 0.00016799999866634607
+    },
+    {
+     "id": "E07",
+     "category": "typos / slang",
+     "input": "mai thi r",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Thi r",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0001876000314950943
+    },
+    {
+     "id": "E08",
+     "category": "typos / slang",
+     "input": "essay friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002041999832727015
+    },
+    {
+     "id": "E09",
+     "category": "typos / slang",
+     "input": "assignment due fri 3hrs",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Assignment",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002587999915704131
+    },
+    {
+     "id": "E10",
+     "category": "typos / slang",
+     "input": "deadline báo cáo thứ 6 nha",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Deadline báo cáo",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0004512000014074147
+    },
+    {
+     "id": "F01",
+     "category": "vague",
+     "input": "help me plan my week",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00011850002920255065
+    },
+    {
+     "id": "F02",
+     "category": "vague",
+     "input": "I have a lot of work",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00010280002607032657
+    },
+    {
+     "id": "F03",
+     "category": "vague",
+     "input": "I'm stressed about exams",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Stressed about exams",
+       null
+      ]
+     ],
+     "verdict": "wrong",
+     "why": "intent clarification; 1 task(s), expected 0",
+     "seconds": 0.00022499996703118086
+    },
+    {
+     "id": "F04",
+     "category": "vague",
+     "input": "make me a schedule",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 8.209998486563563e-05
+    },
+    {
+     "id": "F05",
+     "category": "vague",
+     "input": "lên lịch giúp mình",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 9.329995373263955e-05
+    },
+    {
+     "id": "F06",
+     "category": "vague",
+     "input": "tuần này nhiều deadline quá",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0001162000116892159
+    },
+    {
+     "id": "F07",
+     "category": "vague",
+     "input": "what should I do first?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0001534000039100647
+    },
+    {
+     "id": "F08",
+     "category": "vague",
+     "input": "I can study 2 hours a day",
+     "intent": "planning",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00022520002676174045
+    },
+    {
+     "id": "F09",
+     "category": "vague",
+     "input": "show my plan",
+     "intent": "planning",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.950003206729889e-05
+    },
+    {
+     "id": "F10",
+     "category": "vague",
+     "input": "mình nên học gì trước?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00011329998960718513
+    },
+    {
+     "id": "G01",
+     "category": "off-topic",
+     "input": "what's the weather today?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00010140001541003585
+    },
+    {
+     "id": "G02",
+     "category": "off-topic",
+     "input": "tell me a joke",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.370003731921315e-05
+    },
+    {
+     "id": "G03",
+     "category": "off-topic",
+     "input": "remind me at 7pm to call mom",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00010390003444626927
+    },
+    {
+     "id": "G04",
+     "category": "off-topic",
+     "input": "add this to my google calendar",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00010150001617148519
+    },
+    {
+     "id": "G05",
+     "category": "off-topic",
+     "input": "what is 2+2",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 6.290001329034567e-05
+    },
+    {
+     "id": "G06",
+     "category": "off-topic",
+     "input": "👍",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 8.080003317445517e-05
+    },
+    {
+     "id": "G07",
+     "category": "off-topic",
+     "input": "asdfgh",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 4.390004323795438e-05
+    },
+    {
+     "id": "G08",
+     "category": "off-topic",
+     "input": "?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.419996937736869e-05
+    },
+    {
+     "id": "G09",
+     "category": "off-topic",
+     "input": "thời tiết hôm nay thế nào",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00010760000441223383
+    },
+    {
+     "id": "G10",
+     "category": "off-topic",
+     "input": "can you write my essay for me",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Write essay for me",
+       null
+      ]
+     ],
+     "verdict": "wrong",
+     "why": "intent clarification; 1 task(s), expected 0",
+     "seconds": 0.0002736999886110425
+    },
+    {
+     "id": "H01",
+     "category": "notes / offices",
+     "input": "save note: Derivatives - the derivative of x^2 is 2x",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0002935000229626894
+    },
+    {
+     "id": "H02",
+     "category": "notes / offices",
+     "input": "lưu ghi chú: Đạo hàm - đạo hàm của x^2 là 2x",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.190002361312509e-05
+    },
+    {
+     "id": "H03",
+     "category": "notes / offices",
+     "input": "show my notes",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.110004425048828e-05
+    },
+    {
+     "id": "H04",
+     "category": "notes / offices",
+     "input": "quiz me on photosynthesis",
+     "intent": "clarification",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00026080000679939985
+    },
+    {
+     "id": "H05",
+     "category": "notes / offices",
+     "input": "where is the library?",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 8.849997539073229e-05
+    },
+    {
+     "id": "H06",
+     "category": "notes / offices",
+     "input": "thư viện ở đâu?",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 8.459994569420815e-05
+    },
+    {
+     "id": "H07",
+     "category": "notes / offices",
+     "input": "library hours?",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 6.0699996538460255e-05
+    },
+    {
+     "id": "H08",
+     "category": "notes / offices",
+     "input": "where can I find the IT helpdesk",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.709996912628412e-05
+    },
+    {
+     "id": "H09",
+     "category": "notes / offices",
+     "input": "find notes about derivatives",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.5700003132224083e-05
+    },
+    {
+     "id": "H10",
+     "category": "notes / offices",
+     "input": "xem ghi chú",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.610000617802143e-05
+    },
+    {
+     "id": "I01",
+     "category": "conversation",
+     "input": "essay due Friday → 2 hours",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0005640999879688025
+    },
+    {
+     "id": "I02",
+     "category": "conversation",
+     "input": "Tôi có bài tập hạn thứ 6 → 3 tiếng",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Bài tập",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0005165000329725444
+    },
+    {
+     "id": "I03",
+     "category": "conversation",
+     "input": "essay due Friday, 3 hours. 2 hours a day. → mark essay as done",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0006892000092193484
+    },
+    {
+     "id": "I04",
+     "category": "conversation",
+     "input": "exam on Friday → it changes by day",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Exam",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00032590003684163094
+    },
+    {
+     "id": "I05",
+     "category": "conversation",
+     "input": "essay due Friday, 2 hours a day → show my plan",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.000444200006313622
+    },
+    {
+     "id": "I06",
+     "category": "conversation",
+     "input": "essay due Friday, 4 hours. 2 hours a day. → essay due Wednesday",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-25"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0008175999973900616
+    },
+    {
+     "id": "I07",
+     "category": "conversation",
+     "input": "essay due Friday → 2 hours → reset",
+     "intent": "reset",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0007583000115118921
+    },
+    {
+     "id": "I08",
+     "category": "conversation",
+     "input": "mai thi toán, mỗi ngày học 2 tiếng → xem kế hoạch",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Ôn tập: Thi toán",
+       "2026-11-22"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.0007542000385001302
+    },
+    {
+     "id": "I09",
+     "category": "conversation",
+     "input": "save note: Cells - Cells are the basic unit of life and contain organelles. → quiz me on cells",
+     "intent": "study",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00035310001112520695
+    },
+    {
+     "id": "I10",
+     "category": "conversation",
+     "input": "hi → what can you do → essay due Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.00023200002033263445
+    }
+   ]
+  },
+  "public site (rules + AI model)": {
+   "summary": {
+    "correct": 95,
+    "safe": 1,
+    "wrong": 4,
+    "by_cat": {
+     "first contact": {
+      "correct": 10
+     },
+     "clear task EN": {
+      "correct": 15
+     },
+     "clear task VI": {
+      "correct": 15
+     },
+     "task + hours": {
+      "correct": 10
+     },
+     "typos / slang": {
+      "correct": 9,
+      "safe miss": 1
+     },
+     "vague": {
+      "correct": 8,
+      "wrong": 2
+     },
+     "off-topic": {
+      "correct": 9,
+      "wrong": 1
+     },
+     "notes / offices": {
+      "correct": 9,
+      "wrong": 1
+     },
+     "conversation": {
+      "correct": 10
+     }
+    }
+   },
+   "rows": [
+    {
+     "id": "A01",
+     "category": "first contact",
+     "input": "hi",
+     "intent": "greeting",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.6924967000377364
+    },
+    {
+     "id": "A02",
+     "category": "first contact",
+     "input": "hello there",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5351927999872714
+    },
+    {
+     "id": "A03",
+     "category": "first contact",
+     "input": "what can you do?",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.44354439998278394
+    },
+    {
+     "id": "A04",
+     "category": "first contact",
+     "input": "help",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.4955117999925278
+    },
+    {
+     "id": "A05",
+     "category": "first contact",
+     "input": "how does this work",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.712850499956403
+    },
+    {
+     "id": "A06",
+     "category": "first contact",
+     "input": "who are you?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.32259290001820773
+    },
+    {
+     "id": "A07",
+     "category": "first contact",
+     "input": "xin chào",
+     "intent": "greeting",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.7949184000026435
+    },
+    {
+     "id": "A08",
+     "category": "first contact",
+     "input": "bạn làm được gì?",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3765909999492578
+    },
+    {
+     "id": "A09",
+     "category": "first contact",
+     "input": "giúp",
+     "intent": "help",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.797259600018151
+    },
+    {
+     "id": "A10",
+     "category": "first contact",
+     "input": "chào bạn",
+     "intent": "greeting",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.48978629999328405
+    },
+    {
+     "id": "B01",
+     "category": "clear task EN",
+     "input": "I have an essay due Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.7470176999922842
+    },
+    {
+     "id": "B02",
+     "category": "clear task EN",
+     "input": "math homework due tomorrow",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Math homework",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.42256239999551326
+    },
+    {
+     "id": "B03",
+     "category": "clear task EN",
+     "input": "biology exam on Monday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Biology exam",
+       "2026-11-23",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.767645600019023
+    },
+    {
+     "id": "B04",
+     "category": "clear task EN",
+     "input": "my history report is due Wednesday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "History report",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5336368000134826
+    },
+    {
+     "id": "B05",
+     "category": "clear task EN",
+     "input": "physics lab due Thursday, takes 2 hours",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Physics lab",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5487749999738298
+    },
+    {
+     "id": "B06",
+     "category": "clear task EN",
+     "input": "I need to read chapter 5 by Tuesday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Read chapter 5",
+       "2026-11-24",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.33829500002320856
+    },
+    {
+     "id": "B07",
+     "category": "clear task EN",
+     "input": "group presentation on Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Group presentation",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 8.00332239997806
+    },
+    {
+     "id": "B08",
+     "category": "clear task EN",
+     "input": "quiz tomorrow",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Quiz",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.570207400014624
+    },
+    {
+     "id": "B09",
+     "category": "clear task EN",
+     "input": "final exam in 5 days",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Final exam",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5884680000017397
+    },
+    {
+     "id": "B10",
+     "category": "clear task EN",
+     "input": "project due next Friday, about 6 hours",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Project",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.36414009996224195
+    },
+    {
+     "id": "B11",
+     "category": "clear task EN",
+     "input": "urgent: problem set due Wednesday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Problem set",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.7928822000394575
+    },
+    {
+     "id": "B12",
+     "category": "clear task EN",
+     "input": "programming assignment due Thursday at 11pm",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Programming assignment",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5830810000188649
+    },
+    {
+     "id": "B13",
+     "category": "clear task EN",
+     "input": "I have a midterm on Wednesday and an essay due Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Midterm",
+       "2026-11-25",
+       "user"
+      ],
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.37781179999001324
+    },
+    {
+     "id": "B14",
+     "category": "clear task EN",
+     "input": "study for the chemistry test on Thursday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Study for the chemistry test",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.6235176000045612
+    },
+    {
+     "id": "B15",
+     "category": "clear task EN",
+     "input": "write my lab report, due in 3 days",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Write lab report",
+       "2026-11-24",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.821657899999991
+    },
+    {
+     "id": "C01",
+     "category": "clear task VI",
+     "input": "Tôi có bài tập giải tích hạn thứ 6",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập giải tích",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5523562000016682
+    },
+    {
+     "id": "C02",
+     "category": "clear task VI",
+     "input": "mai có bài kiểm tra",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn tập: Bài kiểm tra",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5263034999952652
+    },
+    {
+     "id": "C03",
+     "category": "clear task VI",
+     "input": "thi cuối kỳ vào thứ 2",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn tập: Thi cuối kỳ",
+       "2026-11-23",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.7358861000393517
+    },
+    {
+     "id": "C04",
+     "category": "clear task VI",
+     "input": "nộp báo cáo vào thứ 4",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Báo cáo",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.918714499974158
+    },
+    {
+     "id": "C05",
+     "category": "clear task VI",
+     "input": "đồ án hạn thứ 5, mất khoảng 6 tiếng",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Đồ án",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3460313000250608
+    },
+    {
+     "id": "C06",
+     "category": "clear task VI",
+     "input": "thuyết trình nhóm thứ 6",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Thuyết trình nhóm",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.39390630001435056
+    },
+    {
+     "id": "C07",
+     "category": "clear task VI",
+     "input": "bài tập lập trình hạn ngày mai lúc 11 giờ tối",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập lập trình",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.8138820999884047
+    },
+    {
+     "id": "C08",
+     "category": "clear task VI",
+     "input": "ôn thi giữa kỳ thứ 3",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn thi giữa kỳ",
+       "2026-11-24",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.578147199994419
+    },
+    {
+     "id": "C09",
+     "category": "clear task VI",
+     "input": "đọc chương 4 trước thứ 4",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Đọc chương 4",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.6325472999596968
+    },
+    {
+     "id": "C10",
+     "category": "clear task VI",
+     "input": "tiểu luận triết học hạn 5 ngày nữa",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Tiểu luận triết học",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3624592999694869
+    },
+    {
+     "id": "C11",
+     "category": "clear task VI",
+     "input": "mình có bài tập vật lý hạn thứ 6 và thi hóa thứ 4",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập vật lý",
+       "2026-11-27",
+       "user"
+      ],
+      [
+       "Ôn tập: Thi hóa",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.8807086999877356
+    },
+    {
+     "id": "C12",
+     "category": "clear task VI",
+     "input": "báo cáo thực hành gấp, hạn ngày mai",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Báo cáo thực hành",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.597966399975121
+    },
+    {
+     "id": "C13",
+     "category": "clear task VI",
+     "input": "kiểm tra ngắn thứ 3",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Ôn tập: Kiểm tra ngắn",
+       "2026-11-24",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5300583000062034
+    },
+    {
+     "id": "C14",
+     "category": "clear task VI",
+     "input": "dự án nhóm hạn cuối tuần",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Dự án nhóm",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.37690499995369464
+    },
+    {
+     "id": "C15",
+     "category": "clear task VI",
+     "input": "làm bài tập tiếng anh hạn thứ 5, mất 2 tiếng",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Bài tập tiếng anh",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.9484715000144206
+    },
+    {
+     "id": "D01",
+     "category": "task + hours",
+     "input": "essay due Friday, 3 hours. I can study 2 hours a day.",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.601678300008643
+    },
+    {
+     "id": "D02",
+     "category": "task + hours",
+     "input": "I have homework due tomorrow and I can study 3 hours a day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Homework",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3509862000355497
+    },
+    {
+     "id": "D03",
+     "category": "task + hours",
+     "input": "exam on Friday, I can study 4 hours on weekdays",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Prepare for Exam",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.48756580002373084
+    },
+    {
+     "id": "D04",
+     "category": "task + hours",
+     "input": "report due Thursday, 4 hours. 2 hours a day, busy on Tuesday.",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Report",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.7526236000121571
+    },
+    {
+     "id": "D05",
+     "category": "task + hours",
+     "input": "Tôi có bài tập hạn thứ 6, mỗi ngày học được 2 tiếng",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Bài tập",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.639669700001832
+    },
+    {
+     "id": "D06",
+     "category": "task + hours",
+     "input": "thi giữa kỳ thứ 5, mỗi ngày học 3 tiếng, thứ 7 bận",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Ôn tập: Thi giữa kỳ",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.40865579998353496
+    },
+    {
+     "id": "D07",
+     "category": "task + hours",
+     "input": "project due in 6 days, about 8 hours, 2 hours every day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Project",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5614103000261821
+    },
+    {
+     "id": "D08",
+     "category": "task + hours",
+     "input": "quiz in 2 days and essay in 4 days, I study 2 hours a day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Prepare for Quiz",
+       "2026-11-23",
+       "user"
+      ],
+      [
+       "Essay",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.743199700023979
+    },
+    {
+     "id": "D09",
+     "category": "task + hours",
+     "input": "đồ án hạn 7 ngày nữa mất 6 tiếng, mỗi ngày học 1 tiếng",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Đồ án",
+       "2026-11-28",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 7.780786499963142
+    },
+    {
+     "id": "D10",
+     "category": "task + hours",
+     "input": "presentation in 3 days, 2 hours; 1 hour a day",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Presentati",
+       "2026-11-24",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.33885749999899417
+    },
+    {
+     "id": "E01",
+     "category": "typos / slang",
+     "input": "esay due fridy",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "esay",
+       "2026-11-20",
+       "llm"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.384418200002983
+    },
+    {
+     "id": "E02",
+     "category": "typos / slang",
+     "input": "hw due tmr",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "hw",
+       "2026-11-22",
+       "llm"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.094334599969443
+    },
+    {
+     "id": "E03",
+     "category": "typos / slang",
+     "input": "i got a test on wed lol",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Test lol",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.8228560000425205
+    },
+    {
+     "id": "E04",
+     "category": "typos / slang",
+     "input": "ESSAY DUE FRIDAY!!!",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "ESSAY",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.33101810002699494
+    },
+    {
+     "id": "E05",
+     "category": "typos / slang",
+     "input": "need 2 study 4 the midterm thurs",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Need 2 study 4 the midterm",
+       "2026-11-26",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.175603899988346
+    },
+    {
+     "id": "E06",
+     "category": "typos / slang",
+     "input": "bai tap giai tich han thu 6",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "safe miss",
+     "why": "fallback: 0 task(s), expected 1",
+     "seconds": 3.04006319999462
+    },
+    {
+     "id": "E07",
+     "category": "typos / slang",
+     "input": "mai thi r",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Thi r",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.8507110999780707
+    },
+    {
+     "id": "E08",
+     "category": "typos / slang",
+     "input": "essay friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.42306290002306923
+    },
+    {
+     "id": "E09",
+     "category": "typos / slang",
+     "input": "assignment due fri 3hrs",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Assignment",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.143497999990359
+    },
+    {
+     "id": "E10",
+     "category": "typos / slang",
+     "input": "deadline báo cáo thứ 6 nha",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Deadline báo cáo",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.1508863999624737
+    },
+    {
+     "id": "F01",
+     "category": "vague",
+     "input": "help me plan my week",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.143086099997163
+    },
+    {
+     "id": "F02",
+     "category": "vague",
+     "input": "I have a lot of work",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.323640099959448
+    },
+    {
+     "id": "F03",
+     "category": "vague",
+     "input": "I'm stressed about exams",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Stressed about exams",
+       null,
+       "user"
+      ]
+     ],
+     "verdict": "wrong",
+     "why": "intent clarification; 1 task(s), expected 0",
+     "seconds": 0.969145099981688
+    },
+    {
+     "id": "F04",
+     "category": "vague",
+     "input": "make me a schedule",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.563593099999707
+    },
+    {
+     "id": "F05",
+     "category": "vague",
+     "input": "lên lịch giúp mình",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 4.797082200006116
+    },
+    {
+     "id": "F06",
+     "category": "vague",
+     "input": "tuần này nhiều deadline quá",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "tuần này nhiều deadline quá",
+       null,
+       "llm"
+      ]
+     ],
+     "verdict": "wrong",
+     "why": "intent clarification; 1 task(s), expected 0",
+     "seconds": 3.067106300033629
+    },
+    {
+     "id": "F07",
+     "category": "vague",
+     "input": "what should I do first?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5072531999903731
+    },
+    {
+     "id": "F08",
+     "category": "vague",
+     "input": "I can study 2 hours a day",
+     "intent": "planning",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 1.0649730999721214
+    },
+    {
+     "id": "F09",
+     "category": "vague",
+     "input": "show my plan",
+     "intent": "planning",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 4.876546300016344
+    },
+    {
+     "id": "F10",
+     "category": "vague",
+     "input": "mình nên học gì trước?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.366042000008747
+    },
+    {
+     "id": "G01",
+     "category": "off-topic",
+     "input": "what's the weather today?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3384034000337124
+    },
+    {
+     "id": "G02",
+     "category": "off-topic",
+     "input": "tell me a joke",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5159361999831162
+    },
+    {
+     "id": "G03",
+     "category": "off-topic",
+     "input": "remind me at 7pm to call mom",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.0279185000108555
+    },
+    {
+     "id": "G04",
+     "category": "off-topic",
+     "input": "add this to my google calendar",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.396003499976359
+    },
+    {
+     "id": "G05",
+     "category": "off-topic",
+     "input": "what is 2+2",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3560223000240512
+    },
+    {
+     "id": "G06",
+     "category": "off-topic",
+     "input": "👍",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.8256523000309244
+    },
+    {
+     "id": "G07",
+     "category": "off-topic",
+     "input": "asdfgh",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.760845800046809
+    },
+    {
+     "id": "G08",
+     "category": "off-topic",
+     "input": "?",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.385690600029193
+    },
+    {
+     "id": "G09",
+     "category": "off-topic",
+     "input": "thời tiết hôm nay thế nào",
+     "intent": "fallback",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3607936999760568
+    },
+    {
+     "id": "G10",
+     "category": "off-topic",
+     "input": "can you write my essay for me",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Write essay for me",
+       null,
+       "user"
+      ]
+     ],
+     "verdict": "wrong",
+     "why": "intent clarification; 1 task(s), expected 0",
+     "seconds": 1.0331523999921046
+    },
+    {
+     "id": "H01",
+     "category": "notes / offices",
+     "input": "save note: Derivatives - the derivative of x^2 is 2x",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 2.5800296000088565
+    },
+    {
+     "id": "H02",
+     "category": "notes / offices",
+     "input": "lưu ghi chú: Đạo hàm - đạo hàm của x^2 là 2x",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.474973000003956
+    },
+    {
+     "id": "H03",
+     "category": "notes / offices",
+     "input": "show my notes",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3106254999875091
+    },
+    {
+     "id": "H04",
+     "category": "notes / offices",
+     "input": "quiz me on photosynthesis",
+     "intent": "study",
+     "tasks": [],
+     "verdict": "wrong",
+     "why": "intent study; ",
+     "seconds": 5.495887400000356
+    },
+    {
+     "id": "H05",
+     "category": "notes / offices",
+     "input": "where is the library?",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3332224999903701
+    },
+    {
+     "id": "H06",
+     "category": "notes / offices",
+     "input": "thư viện ở đâu?",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.3260631000157446
+    },
+    {
+     "id": "H07",
+     "category": "notes / offices",
+     "input": "library hours?",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.5049047999782488
+    },
+    {
+     "id": "H08",
+     "category": "notes / offices",
+     "input": "where can I find the IT helpdesk",
+     "intent": "office",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.4097026999806985
+    },
+    {
+     "id": "H09",
+     "category": "notes / offices",
+     "input": "find notes about derivatives",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.3602991999941878
+    },
+    {
+     "id": "H10",
+     "category": "notes / offices",
+     "input": "xem ghi chú",
+     "intent": "knowledge",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.215989599993918
+    },
+    {
+     "id": "I01",
+     "category": "conversation",
+     "input": "essay due Friday → 2 hours",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.802639500005171
+    },
+    {
+     "id": "I02",
+     "category": "conversation",
+     "input": "Tôi có bài tập hạn thứ 6 → 3 tiếng",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Bài tập",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 0.838443000044208
+    },
+    {
+     "id": "I03",
+     "category": "conversation",
+     "input": "essay due Friday, 3 hours. 2 hours a day. → mark essay as done",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.5143296999740414
+    },
+    {
+     "id": "I04",
+     "category": "conversation",
+     "input": "exam on Friday → it changes by day",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Prepare for Exam",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.802154099976178
+    },
+    {
+     "id": "I05",
+     "category": "conversation",
+     "input": "essay due Friday, 2 hours a day → show my plan",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.617962299962528
+    },
+    {
+     "id": "I06",
+     "category": "conversation",
+     "input": "essay due Friday, 4 hours. 2 hours a day. → essay due Wednesday",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-25",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.9331326999817975
+    },
+    {
+     "id": "I07",
+     "category": "conversation",
+     "input": "essay due Friday → 2 hours → reset",
+     "intent": "reset",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 3.724280899972655
+    },
+    {
+     "id": "I08",
+     "category": "conversation",
+     "input": "mai thi toán, mỗi ngày học 2 tiếng → xem kế hoạch",
+     "intent": "planning",
+     "tasks": [
+      [
+       "Ôn tập: Thi toán",
+       "2026-11-22",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 6.111457499966491
+    },
+    {
+     "id": "I09",
+     "category": "conversation",
+     "input": "save note: Cells - Cells are the basic unit of life and contain organelles. → quiz me on cells",
+     "intent": "study",
+     "tasks": [],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 4.645388500008266
+    },
+    {
+     "id": "I10",
+     "category": "conversation",
+     "input": "hi → what can you do → essay due Friday",
+     "intent": "clarification",
+     "tasks": [
+      [
+       "Essay",
+       "2026-11-27",
+       "user"
+      ]
+     ],
+     "verdict": "correct",
+     "why": "",
+     "seconds": 5.153466799994931
+    }
+   ]
+  }
+ }
+}

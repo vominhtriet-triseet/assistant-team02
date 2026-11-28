@@ -1,0 +1,1132 @@
+{
+ "version": "fb7d7da",
+ "cases": [
+  {
+   "id": "N01",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.1699972674250603e-05,
+    "S2 Load session": 0.0052997000166215,
+    "S3 Understand message": 0.0007459999760612845,
+    "S4 Plan schedule": 9.310001041740179e-05,
+    "S5 Save session": 0.00885700003709644,
+    "S6 Build reply": 0.00017690000822767615
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N02",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 8.79995059221983e-06,
+    "S2 Load session": 0.005736400024034083,
+    "S3 Understand message": 0.0010308000491932034,
+    "S4 Plan schedule": 0.00011669995728880167,
+    "S5 Save session": 0.008698799996636808,
+    "S6 Build reply": 0.0001645000302232802
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N03",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.9000028260052204e-05,
+    "S2 Load session": 0.005932200001552701,
+    "S3 Understand message": 0.0008599000284448266,
+    "S4 Plan schedule": 7.819995516911149e-05,
+    "S5 Save session": 0.008940500032622367,
+    "S6 Build reply": 0.00021660001948475838
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N04",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.2300035450607538e-05,
+    "S2 Load session": 0.006198599992785603,
+    "S3 Understand message": 0.000653000024612993,
+    "S4 Plan schedule": 0.00010689999908208847,
+    "S5 Save session": 0.009047699975781143,
+    "S6 Build reply": 0.00016980001237243414
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    4,
+    4
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N05",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.079996582120657e-05,
+    "S2 Load session": 0.0068308000336401165,
+    "S3 Understand message": 0.0014847000129520893,
+    "S4 Plan schedule": 0.00013599998783320189,
+    "S5 Save session": 0.011855299992021173,
+    "S6 Build reply": 0.00020700000459328294
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    7,
+    7
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N06",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 9.500014130026102e-06,
+    "S2 Load session": 0.00713689997792244,
+    "S3 Understand message": 0.00120310002239421,
+    "S4 Plan schedule": 9.370001498609781e-05,
+    "S5 Save session": 0.009640000003855675,
+    "S6 Build reply": 0.00018770003225654364
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    6,
+    6
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N07",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.0399962775409222e-05,
+    "S2 Load session": 0.005994200007990003,
+    "S3 Understand message": 0.0007307000341825187,
+    "S4 Plan schedule": 0.00011239998275414109,
+    "S5 Save session": 0.010112699994351715,
+    "S6 Build reply": 0.0002313999575562775
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "N08",
+   "category": "normal",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.4699995517730713e-05,
+    "S2 Load session": 0.005445100017823279,
+    "S3 Understand message": 0.0010726000182330608,
+    "S4 Plan schedule": 8.420000085607171e-05,
+    "S5 Save session": 0.009595400013495237,
+    "S6 Build reply": 0.0002183000324293971
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "B01",
+   "category": "busy calendar",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.0400020983070135e-05,
+    "S2 Load session": 0.0056362999603152275,
+    "S3 Understand message": 0.0007889000116847456,
+    "S4 Plan schedule": 9.549997048452497e-05,
+    "S5 Save session": 0.009397599962539971,
+    "S6 Build reply": 0.00018930004443973303
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    4,
+    4
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "B02",
+   "category": "busy calendar",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 8.500006515532732e-06,
+    "S2 Load session": 0.0057891999604180455,
+    "S3 Understand message": 0.0010303000453859568,
+    "S4 Plan schedule": 0.00010760000441223383,
+    "S5 Save session": 0.012702400039415807,
+    "S6 Build reply": 0.00024770002346485853
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "B03",
+   "category": "busy calendar",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.8300022929906845e-05,
+    "S2 Load session": 0.011555300035979599,
+    "S3 Understand message": 0.0011718999594449997,
+    "S4 Plan schedule": 0.00011060002725571394,
+    "S5 Save session": 0.010512500011827797,
+    "S6 Build reply": 0.00036580004962161183
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "B04",
+   "category": "busy calendar",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 2.3200002033263445e-05,
+    "S2 Load session": 0.006460100004915148,
+    "S3 Understand message": 0.0008777000475674868,
+    "S4 Plan schedule": 0.00011659995652735233,
+    "S5 Save session": 0.008279400004539639,
+    "S6 Build reply": 0.00017090002074837685
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "B05",
+   "category": "busy calendar",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.5899946447461843e-05,
+    "S2 Load session": 0.006406600004993379,
+    "S3 Understand message": 0.0010644000140018761,
+    "S4 Plan schedule": 0.00012229999992996454,
+    "S5 Save session": 0.009888799977488816,
+    "S6 Build reply": 0.00028030003886669874
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "D01",
+   "category": "deadline pressure",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.5199999324977398e-05,
+    "S2 Load session": 0.007645000005140901,
+    "S3 Understand message": 0.0009526999783702195,
+    "S4 Plan schedule": 0.000125700025819242,
+    "S5 Save session": 0.010490100015886128,
+    "S6 Build reply": 0.00017220003064721823
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "D02",
+   "category": "deadline pressure",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 8.79995059221983e-06,
+    "S2 Load session": 0.005286300031002611,
+    "S3 Understand message": 0.0009575000149197876,
+    "S4 Plan schedule": 0.0001309000072069466,
+    "S5 Save session": 0.011555799981579185,
+    "S6 Build reply": 0.0001925000105984509
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "D03",
+   "category": "deadline pressure",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 8.500006515532732e-06,
+    "S2 Load session": 0.007228399976156652,
+    "S3 Understand message": 0.0012027999619022012,
+    "S4 Plan schedule": 0.00016350002260878682,
+    "S5 Save session": 0.013183700037188828,
+    "S6 Build reply": 0.0002478999667800963
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "D04",
+   "category": "deadline pressure",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.7400016076862812e-05,
+    "S2 Load session": 0.0087368999957107,
+    "S3 Understand message": 0.0011164999450556934,
+    "S4 Plan schedule": 0.00015760003589093685,
+    "S5 Save session": 0.010087899980135262,
+    "S6 Build reply": 0.0003161000204272568
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "D05",
+   "category": "deadline pressure",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.9600032828748226e-05,
+    "S2 Load session": 0.008729100052732974,
+    "S3 Understand message": 0.0012174000730738044,
+    "S4 Plan schedule": 0.00012389995390549302,
+    "S5 Save session": 0.01550489995861426,
+    "S6 Build reply": 0.0004237999673932791
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "A01",
+   "category": "ambiguous input",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 3.119994653388858e-05,
+    "S2 Load session": 0.008442500024102628,
+    "S3 Understand message": 0.0007440999615937471,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.009117499983403832,
+    "S6 Build reply": 0.00013649999164044857
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "clarification"
+  },
+  {
+   "id": "A02",
+   "category": "ambiguous input",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 1.5900004655122757e-05,
+    "S2 Load session": 0.015787400014232844,
+    "S3 Understand message": 0.0010568000143393874,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.01825660007307306,
+    "S6 Build reply": 0.0003000999568030238
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    4,
+    4
+   ],
+   "intent": "clarification"
+  },
+  {
+   "id": "A03",
+   "category": "ambiguous input",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.569994492456317e-05,
+    "S2 Load session": 0.00811330002034083,
+    "S3 Understand message": 0.0007676999666728079,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.009038399963174015,
+    "S6 Build reply": 0.00020300003234297037
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    4,
+    4
+   ],
+   "intent": "clarification"
+  },
+  {
+   "id": "A04",
+   "category": "ambiguous input",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 2.8699985705316067e-05,
+    "S2 Load session": 0.017026899964548647,
+    "S3 Understand message": 0.001537499949336052,
+    "S4 Plan schedule": 0.0003207000554539263,
+    "S5 Save session": 0.022225099964998662,
+    "S6 Build reply": 0.000584700028412044
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "C01",
+   "category": "conflict",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.4999997802078724e-05,
+    "S2 Load session": 0.007296999974641949,
+    "S3 Understand message": 0.0010646000155247748,
+    "S4 Plan schedule": 0.00011899997480213642,
+    "S5 Save session": 0.012863499985542148,
+    "S6 Build reply": 0.00021890003699809313
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "C02",
+   "category": "conflict",
+   "turns": 3,
+   "timings": {
+    "S1 Validate request": 3.430002834647894e-05,
+    "S2 Load session": 0.024270800000522286,
+    "S3 Understand message": 0.002519099973142147,
+    "S4 Plan schedule": 0.00039170001400634646,
+    "S5 Save session": 0.03459639998618513,
+    "S6 Build reply": 0.0008390000439248979
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "C03",
+   "category": "conflict",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 2.210005186498165e-05,
+    "S2 Load session": 0.010278300032950938,
+    "S3 Understand message": 0.0011081000557169318,
+    "S4 Plan schedule": 0.00012469995999708772,
+    "S5 Save session": 0.012121599982492626,
+    "S6 Build reply": 0.00022119999630376697
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "C04",
+   "category": "conflict",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 2.7600035537034273e-05,
+    "S2 Load session": 0.008987200038973242,
+    "S3 Understand message": 0.0008795000030659139,
+    "S4 Plan schedule": 0.00010200001997873187,
+    "S5 Save session": 0.01213729998562485,
+    "S6 Build reply": 0.00016409996896982193
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "R01",
+   "category": "rescheduling",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 2.4100008886307478e-05,
+    "S2 Load session": 0.017113099980633706,
+    "S3 Understand message": 0.0015992000116966665,
+    "S4 Plan schedule": 0.00026240001898258924,
+    "S5 Save session": 0.025605899980291724,
+    "S6 Build reply": 0.0007902000215835869
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    5,
+    5
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "R02",
+   "category": "rescheduling",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 7.360003655776381e-05,
+    "S2 Load session": 0.014214599970728159,
+    "S3 Understand message": 0.0011513000936247408,
+    "S4 Plan schedule": 0.00017289997776970267,
+    "S5 Save session": 0.01967880001757294,
+    "S6 Build reply": 0.0005156000261195004
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    4,
+    4
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "R03",
+   "category": "rescheduling",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 2.0399922505021095e-05,
+    "S2 Load session": 0.011543800006620586,
+    "S3 Understand message": 0.0011935000075027347,
+    "S4 Plan schedule": 0.00023449998116120696,
+    "S5 Save session": 0.01834529999177903,
+    "S6 Build reply": 0.0004036999889649451
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "R04",
+   "category": "rescheduling",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 1.839996548369527e-05,
+    "S2 Load session": 0.012636300001759082,
+    "S3 Understand message": 0.0017046000575646758,
+    "S4 Plan schedule": 0.0002484999713487923,
+    "S5 Save session": 0.019475999928545207,
+    "S6 Build reply": 0.00033389998134225607
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    4,
+    4
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "F01",
+   "category": "FR check",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 1.629994949325919e-05,
+    "S2 Load session": 0.011729600024409592,
+    "S3 Understand message": 0.001320500043220818,
+    "S4 Plan schedule": 0.00028360000578686595,
+    "S5 Save session": 0.02060609997715801,
+    "S6 Build reply": 0.0004482000367715955
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "F02",
+   "category": "FR check",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.2299977242946625e-05,
+    "S2 Load session": 0.006161900004372001,
+    "S3 Understand message": 0.0006225000252015889,
+    "S4 Plan schedule": 9.079999290406704e-05,
+    "S5 Save session": 0.013524700014386326,
+    "S6 Build reply": 0.0002825999981723726
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "F03",
+   "category": "FR check",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.8600025214254856e-05,
+    "S2 Load session": 0.008676800003740937,
+    "S3 Understand message": 0.0011546000023372471,
+    "S4 Plan schedule": 0.00012019998393952847,
+    "S5 Save session": 0.008234600012656301,
+    "S6 Build reply": 0.00015320000238716602
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": false,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": false,
+   "notes": [
+    "expected at least 2 tasks from the goal, got 1"
+   ],
+   "fields": [
+    2,
+    3
+   ],
+   "intent": "planning"
+  },
+  {
+   "id": "K01",
+   "category": "knowledge",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 7.90000194683671e-06,
+    "S2 Load session": 0.008411900023929775,
+    "S3 Understand message": 0.0005101000424474478,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.008431000052951276,
+    "S6 Build reply": 8.849997539073229e-05
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    2,
+    2
+   ],
+   "intent": "knowledge"
+  },
+  {
+   "id": "K02",
+   "category": "knowledge",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 2.600002335384488e-05,
+    "S2 Load session": 0.014400400046724826,
+    "S3 Understand message": 0.0005387000273913145,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.01660620007896796,
+    "S6 Build reply": 0.000256099971011281
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "knowledge"
+  },
+  {
+   "id": "Q01",
+   "category": "study",
+   "turns": 2,
+   "timings": {
+    "S1 Validate request": 1.8700025975704193e-05,
+    "S2 Load session": 0.012846500030718744,
+    "S3 Understand message": 0.0009137999732047319,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.017550499993376434,
+    "S6 Build reply": 0.00024419999681413174
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    2,
+    2
+   ],
+   "intent": "study"
+  },
+  {
+   "id": "Q02",
+   "category": "study",
+   "turns": 3,
+   "timings": {
+    "S1 Validate request": 2.7599919121712446e-05,
+    "S2 Load session": 0.02568060002522543,
+    "S3 Understand message": 0.001102500013075769,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.03207050007767975,
+    "S6 Build reply": 0.0004336000420153141
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    2,
+    2
+   ],
+   "intent": "study"
+  },
+  {
+   "id": "O01",
+   "category": "office",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.8600025214254856e-05,
+    "S2 Load session": 0.007837500015739352,
+    "S3 Understand message": 0.00024289998691529036,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.011810500000137836,
+    "S6 Build reply": 0.0001469000126235187
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    2,
+    2
+   ],
+   "intent": "office"
+  },
+  {
+   "id": "O02",
+   "category": "office",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.4599994756281376e-05,
+    "S2 Load session": 0.008354899997357279,
+    "S3 Understand message": 0.00029419997008517385,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.014685200003441423,
+    "S6 Build reply": 0.00014699995517730713
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [],
+   "fields": [
+    3,
+    3
+   ],
+   "intent": "office"
+  },
+  {
+   "id": "V01",
+   "category": "invalid input",
+   "turns": 1,
+   "timings": {
+    "S1 Validate request": 1.7200014553964138e-05,
+    "S2 Load session": 0.0,
+    "S3 Understand message": 0.0,
+    "S4 Plan schedule": 0.0,
+    "S5 Save session": 0.0,
+    "S6 Build reply": 0.0
+   },
+   "ok": {
+    "S1 Validate request": true,
+    "S2 Load session": true,
+    "S3 Understand message": true,
+    "S4 Plan schedule": true,
+    "S5 Save session": true,
+    "S6 Build reply": true
+   },
+   "pass": true,
+   "notes": [
+    "rejected as expected"
+   ],
+   "fields": [
+    0,
+    0
+   ]
+  }
+ ],
+ "accuracy": [
+  145,
+  146
+ ]
+}

@@ -3,6 +3,7 @@ profiling, security checks, and bug reproduction across versions.
 
     python eval/quality_eval.py unit          # unit/component table from pytest
     python eval/quality_eval.py sim [--public] # 5 concurrent users for 60 s (+ 5-user burst on the model path)
+    python eval/quality_eval.py same [--public] # 5 users send the same question at once, 10 rounds
     python eval/quality_eval.py stress        # task volume, concurrency ramp, breaking point, recovery
     python eval/quality_eval.py profile       # time per stage, CPU, memory, hottest functions
     python eval/quality_eval.py security [--public]
@@ -271,6 +272,88 @@ def sim_section(public: bool) -> tuple[list[str], dict]:
                "| Arrival order | HTTP | Seconds | Task source |", "|---|---|---|---|"]
         md += [f"| {i + 1} | {r['status']} | {r['seconds']} | {', '.join(s or '-' for s in r['source'])} |" for i, r in enumerate(burst)]
         data["burst"] = burst
+    return md, data
+
+
+# ---------------------------------------------------------------- 2b. simulation: 5 users, the same question
+
+SAME_QUESTION = ("I have an essay due Friday, about 3 hours, and a quiz on Wednesday. "
+                 "I can study 2 hours on weekdays and I am busy on Thursday.")
+SAME_CAP = [2, 2, 2, 0, 2, 0, 0]  # true hours Mon..Sun for SAME_QUESTION
+
+
+def same_round(base: str, message: str, users: int = 5, timeout: float = 120) -> list[dict]:
+    out, barrier = [None] * users, threading.Barrier(users)
+
+    def one(i):
+        barrier.wait()
+        status, body, seconds = post(base, {"message": message}, timeout=timeout)
+        out[i] = {"status": status, "seconds": seconds, "body": body}
+
+    threads = [threading.Thread(target=one, args=(i,)) for i in range(users)]
+    [t.start() for t in threads]
+    [t.join() for t in threads]
+    return out
+
+
+def answer_key(body: dict) -> str:
+    """What must be identical for every student who asked the same thing."""
+    return json.dumps({k: body.get(k) for k in ("intent", "tasks", "schedule", "warnings", "assumptions")}, sort_keys=True, default=str)
+
+
+def same_section(public: bool) -> tuple[list[str], dict]:
+    srv = Server()
+    rounds, lat = [], []
+    for _ in range(10):
+        res = same_round(srv.base, SAME_QUESTION)
+        ok = [r for r in res if r["status"] == 200]
+        lat += [r["seconds"] for r in res]
+        sids = {r["body"].get("session_id") for r in ok}
+        keys = {answer_key(r["body"]) for r in ok}
+        violations = sum(len(oracle(r["body"].get("schedule") or [], r["body"].get("tasks", []), r["body"].get("warnings", []),
+                                    SAME_CAP, set(), date.today())) for r in ok)
+        mismatched = sum(stored_tasks(srv.db, r["body"]["session_id"]) != r["body"]["tasks"] for r in ok)
+        rounds.append({"ok": len(ok), "errors": len(res) - len(ok), "sessions": len(sids), "distinct_answers": len(keys),
+                       "violations": violations, "stored_mismatch": mismatched,
+                       "tasks": [t["title"] for t in ok[0]["body"]["tasks"]] if ok else []})
+    srv.stop()
+    s = latency(lat)
+    total_ok = sum(r["ok"] for r in rounds)
+    md = ["## 2b. Simulation: 5 concurrent users, the same question", "",
+          f"Five users send exactly the same message at the same moment, 10 rounds (50 requests), local server, rules path:", "",
+          f"> {SAME_QUESTION}", "",
+          "| Check | Result |", "|---|---|",
+          f"| Requests answered (HTTP 200) | {total_ok}/50 |",
+          f"| Errors | {sum(r['errors'] for r in rounds)} |",
+          f"| Separate sessions per round (expected 5) | {', '.join(str(r['sessions']) for r in rounds)} |",
+          f"| Different answers within a round (expected 1) | {', '.join(str(r['distinct_answers']) for r in rounds)} |",
+          f"| Hard-constraint violations | {sum(r['violations'] for r in rounds)} |",
+          f"| Stored record ≠ reply | {sum(r['stored_mismatch'] for r in rounds)} |",
+          f"| Tasks read | {', '.join(rounds[0]['tasks'])} |",
+          "", *LAT_HEAD, lat_row("5 users × 10 rounds", s)]
+    data = {"rounds": rounds, "latency": s}
+    if public:
+        rules = same_round(PUBLIC, SAME_QUESTION)
+        for r in rules:
+            if r["body"].get("session_id"):
+                post(PUBLIC, {"session_id": r["body"]["session_id"]}, path="/api/reset")
+        time.sleep(12)  # stay under the 8-requests-per-10-s rate limit
+        model = same_round(PUBLIC, LLM_MESSAGE)
+        for r in model:
+            if r["body"].get("session_id"):
+                post(PUBLIC, {"session_id": r["body"]["session_id"]}, path="/api/reset")
+        md += ["", "**On the public site** (assistant.triseet.site, one round each):", "",
+               "| Question | HTTP codes | Seconds (sorted) | Different answers | Task source |", "|---|---|---|---|---|"]
+        for name, res in (("Rules question above", rules), ("Message that needs the AI model", model)):
+            ok = [r for r in res if r["status"] == 200]
+            md.append(f"| {name} | {', '.join(str(r['status']) for r in res)} | "
+                      f"{', '.join(f'{x:.2f}' for x in sorted(r['seconds'] for r in res))} | {len({answer_key(r['body']) for r in ok})} | "
+                      f"{', '.join(sorted({t.get('source', '-') for r in ok for t in r['body'].get('tasks', [])}))} |")
+        data["public_rules"] = [{"status": r["status"], "seconds": r["seconds"]} for r in rules]
+        data["public_model"] = [{"status": r["status"], "seconds": r["seconds"],
+                                 "titles": [t["title"] for t in r["body"].get("tasks", [])]} for r in model]
+        titles = {tuple(x["titles"]) for x in data["public_model"]}
+        md.append(f"\nModel answers: {len(titles)} distinct task list(s): " + "; ".join(" / ".join(t) for t in titles))
     return md, data
 
 
@@ -713,7 +796,7 @@ def bugs_section() -> tuple[list[str], dict]:
 
 # ---------------------------------------------------------------- main
 
-SECTIONS = {"unit": unit_section, "sim": sim_section, "stress": stress_section, "profile": profile_section,
+SECTIONS = {"unit": unit_section, "sim": sim_section, "same": same_section, "stress": stress_section, "profile": profile_section,
             "security": security_section, "bugs": bugs_section}
 
 
@@ -730,7 +813,7 @@ def main() -> int:
     data = {"version": ver}
     for name in names:
         fn = SECTIONS[name]
-        section_md, section_data = fn(args.public) if name in ("sim", "security") else fn()
+        section_md, section_data = fn(args.public) if name in ("sim", "same", "security") else fn()
         md += section_md + [""]
         data[name] = section_data
         print("\n".join(section_md), flush=True)

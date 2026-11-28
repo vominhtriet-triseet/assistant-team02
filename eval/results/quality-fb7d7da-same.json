@@ -1,0 +1,196 @@
+{
+ "version": "fb7d7da",
+ "same": {
+  "rounds": [
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   },
+   {
+    "ok": 5,
+    "errors": 0,
+    "sessions": 5,
+    "distinct_answers": 1,
+    "violations": 0,
+    "stored_mismatch": 0,
+    "tasks": [
+     "Essay",
+     "Prepare for Quiz"
+    ]
+   }
+  ],
+  "latency": {
+   "n": 50,
+   "mean": 115.18940800102428,
+   "min": 18.096800020430237,
+   "p50": 97.00100001646206,
+   "p90": 192.4565999652259,
+   "p95": 292.17859997879714,
+   "p99": 320.3090999741107,
+   "max": 320.3090999741107
+  },
+  "public_rules": [
+   {
+    "status": 200,
+    "seconds": 0.7438394999480806
+   },
+   {
+    "status": 200,
+    "seconds": 0.694839299947489
+   },
+   {
+    "status": 200,
+    "seconds": 0.6527887000120245
+   },
+   {
+    "status": 200,
+    "seconds": 0.7049698999617249
+   },
+   {
+    "status": 200,
+    "seconds": 0.640459300018847
+   }
+  ],
+  "public_model": [
+   {
+    "status": 200,
+    "seconds": 6.118599400040694,
+    "titles": [
+     "hoàn thành bài tập đồ thị và cây nhị phân"
+    ]
+   },
+   {
+    "status": 200,
+    "seconds": 11.873810200020671,
+    "titles": [
+     "hoàn thành bài tập đồ thị và cây nhị phân"
+    ]
+   },
+   {
+    "status": 200,
+    "seconds": 14.818748900026549,
+    "titles": [
+     "hoàn thành bài tập đồ thị và cây nhị phân"
+    ]
+   },
+   {
+    "status": 200,
+    "seconds": 3.221391900035087,
+    "titles": [
+     "hoàn thành bài tập đồ thị và cây nhị phân"
+    ]
+   },
+   {
+    "status": 200,
+    "seconds": 8.984562700032257,
+    "titles": [
+     "hoàn thành bài tập đồ thị và cây nhị phân"
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,150 @@
+{
+ "version": "fb7d7da",
+ "run": "2026-11-28T22:49:28",
+ "incident_model": {
+  "rows": [
+   {
+    "i": 1,
+    "status": 200,
+    "seconds": 1.12,
+    "intent": "clarification",
+    "sources": [
+     "llm"
+    ],
+    "model_alive": true,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 2,
+    "status": 200,
+    "seconds": 1.04,
+    "intent": "clarification",
+    "sources": [
+     "llm"
+    ],
+    "model_alive": true,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 3,
+    "status": 200,
+    "seconds": 1.04,
+    "intent": "clarification",
+    "sources": [
+     "llm"
+    ],
+    "model_alive": true,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 4,
+    "status": 200,
+    "seconds": 1.04,
+    "intent": "clarification",
+    "sources": [
+     "llm"
+    ],
+    "model_alive": true,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 5,
+    "status": 200,
+    "seconds": 1.03,
+    "intent": "clarification",
+    "sources": [
+     "llm"
+    ],
+    "model_alive": true,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 6,
+    "status": 500,
+    "seconds": 0.46,
+    "intent": null,
+    "sources": [],
+    "model_alive": false,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 7,
+    "status": 200,
+    "seconds": 2.02,
+    "intent": "clarification",
+    "sources": [
+     "user"
+    ],
+    "model_alive": false,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 8,
+    "status": 200,
+    "seconds": 2.04,
+    "intent": "clarification",
+    "sources": [
+     "user"
+    ],
+    "model_alive": false,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 9,
+    "status": 200,
+    "seconds": 2.06,
+    "intent": "clarification",
+    "sources": [
+     "user"
+    ],
+    "model_alive": false,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 10,
+    "status": 200,
+    "seconds": 2.05,
+    "intent": "clarification",
+    "sources": [
+     "user"
+    ],
+    "model_alive": false,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 11,
+    "status": 200,
+    "seconds": 2.11,
+    "intent": "clarification",
+    "sources": [
+     "user"
+    ],
+    "model_alive": false,
+    "stored_eq_reply": true
+   },
+   {
+    "i": 12,
+    "status": 200,
+    "seconds": 2.08,
+    "intent": "clarification",
+    "sources": [
+     "user"
+    ],
+    "model_alive": false,
+    "stored_eq_reply": true
+   }
+  ],
+  "sessions": 12,
+  "intact_after": 12
+ },
+ "incident_restart": {
+  "sessions": 20,
+  "inflight": 5,
+  "inflight_failed": 4,
+  "inflight_consistent": 5,
+  "untouched": 15,
+  "untouched_intact": 15,
+  "restart_to_answer_s": 0.56,
+  "kill_to_answer_s": 0.56
+ }
+}
