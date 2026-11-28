@@ -11,6 +11,7 @@ and falls back to the rule-based result when the call fails.
 """
 from __future__ import annotations
 
+import http.client
 import json
 import os
 import threading
@@ -65,7 +66,9 @@ def _post_json(url: str, payload: dict, headers: dict[str, str], timeout: float)
     try:
         with _GPU, urllib.request.urlopen(request, timeout=timeout) as response:
             return json.loads(response.read().decode("utf-8"))
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError) as exc:
+    # OSError covers URLError, timeouts and a connection dropped mid-answer (BUG-09);
+    # HTTPException covers a truncated reply; ValueError covers bad JSON or bad UTF-8.
+    except (OSError, http.client.HTTPException, ValueError) as exc:
         raise LLMError(f"Could not reach the language model: {exc}") from exc
 
 
