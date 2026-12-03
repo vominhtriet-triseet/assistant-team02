@@ -1,6 +1,6 @@
-# Feature 1 evaluation results — version `80b1b0b`
+# Feature 1 evaluation results — version `ba43421`
 
-Run 2026-12-04T01:26:57 on Windows 11, Python 3.12.10. Scenario dates are resolved against 2026-10-26 (Monday). Rules-only mode (no language model) unless stated.
+Run 2026-12-04T01:29:53 on Windows 11, Python 3.12.10. Scenario dates are resolved against 2026-10-26 (Monday). Rules-only mode (no language model) unless stated.
 
 ## Summary
 
@@ -8,10 +8,10 @@ Run 2026-12-04T01:26:57 on Windows 11, Python 3.12.10. Scenario dates are resolv
 |---|---|---|---|---|
 | Correctness | Schedule validity rate (30 core scenarios) | >= 90% | 30/30 = 100.0% | Met |
 | Correctness | All scenarios incl. FR checks | (info) | 33/33 = 100.0% | info |
-| Efficiency | Median / P90 response time, rules path (HTTP + SQLite) | <= 5 s / <= 10 s | 10.8 ms / 18.4 ms | Met |
+| Efficiency | Median / P90 response time, rules path (HTTP + SQLite) | <= 5 s / <= 10 s | 10.3 ms / 27.6 ms | Met |
 | Reliability | Successful-run rate (99 conversations) | >= 98%, 0 lost/duplicated | 99/99 = 100.0% | Met |
 | Usability | Unaided task completion (5 users) | >= 80% | not run yet | Not measurable yet |
-| Scalability | 50-task median vs 10-task baseline; success | <= 2x; >= 95% | 1.39x; 5/5 = 100.0% | Met |
+| Scalability | 50-task median vs 10-task baseline; success | <= 2x; >= 95% | 1.38x; 5/5 = 100.0% | Met |
 | Constraint handling | Undisclosed hard-constraint violations | 0 | 0 | Met |
 | Constraint handling | Infeasible cases disclosed | >= 90% | 9/9 = 100.0% | Met |
 | Constraint handling | Missing-information cases clarified (FR-03) | 100% | 3/3 = 100.0% | Met |
@@ -31,9 +31,9 @@ Run 2026-12-04T01:26:57 on Windows 11, Python 3.12.10. Scenario dates are resolv
 
 | Tasks | Median | P90 | Successful runs | Violations |
 |---|---|---|---|---|
-| 10 | 13.3 ms | 30.6 ms | 5/5 | 0 |
-| 30 | 14.8 ms | 15.1 ms | 5/5 | 0 |
-| 50 | 18.6 ms | 21.8 ms | 5/5 | 0 |
+| 10 | 12.9 ms | 27.0 ms | 5/5 | 0 |
+| 30 | 16.0 ms | 42.6 ms | 5/5 | 0 |
+| 50 | 17.7 ms | 37.9 ms | 5/5 | 0 |
 
 ## Scenario results
 
