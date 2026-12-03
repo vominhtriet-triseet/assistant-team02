@@ -50,8 +50,8 @@ PLANNING_HINT_RE = re.compile(r"\b(?:plan|schedule|deadline|due|exam|study|homew
                               r"|kế hoạch|lịch|hạn|thi|kiểm tra|bài tập|ôn|học|nộp|đồ án|báo cáo|môn)\b")
 MAX_TITLE_WORDS = 8  # rule-read titles longer than this are probably a whole sentence
 # "I want to get ready for my final": a goal, so the exam is broken into study steps (FR-02).
-GOAL_RE = re.compile(r"\b(?:get ready for|be ready for|prepare for|preparing for|want to (?:pass|ace|do well)|my goal"
-                     r"|chuẩn bị (?:cho|thi)|ôn thi|mục tiêu)\b")
+GOAL_RE = re.compile(r"\b(?:get ready for|be ready for|want to (?:pass|ace|do well)|my goal|goal is"
+                     r"|sẵn sàng cho|muốn (?:đạt|qua|đậu)|mục tiêu)\b")
 GOAL_STEPS = [("Review notes: {topic}", 3 / 8), ("Practice problems: {topic}", 3 / 8)]  # the exam keeps the last 2/8
 VARIES_RE = re.compile(r"\b(?:changes|varies|depends|different|tùy|thay đổi|khác nhau)\b")
 EXAMPLES = {

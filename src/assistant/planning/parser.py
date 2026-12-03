@@ -69,6 +69,9 @@ BLOCKED_RE = re.compile(
     r"\b(?:busy|not free|not available|unavailable|no time|can't study|cannot study|none|no study|day off|off"
     r"|bận|không rảnh|không học|kín lịch|nghỉ)\b", re.I
 )
+# Without a date or a duration, a clause is a task only if it says there is work to do.
+TODO_RE = re.compile(r"\b(?:have|has|had|need|needs|must|should|got|gotta|to do|todo|finish|submit|prepare|start"
+                     r"|cần|phải|có|làm|nộp|chuẩn bị|ôn|học)\b", re.I)
 EXCEPT_RE = re.compile(r"\b(?:except|apart from|other than|trừ|ngoại trừ)\b", re.I)
 PRIORITY_HIGH = re.compile(r"\b(?:urgent|asap|important|high priority|gấp|quan trọng|khẩn cấp|ưu tiên cao)\b", re.I)
 PRIORITY_LOW = re.compile(r"\b(?:low priority|không gấp|không quan trọng|ưu tiên thấp)\b", re.I)
@@ -252,8 +255,8 @@ def _parse_task(clause: str, today: date, result: ParseResult, lang: str = "en")
         work = PRIORITY_HIGH.sub(" ", work)
 
     name = _clean_title(work)
-    if len(name.split()) < 2 and task.deadline is None and task.hours_assumed:
-        return None  # e.g. "Can you help me study?" carries no task details
+    if task.deadline is None and task.hours_assumed and (len(name.split()) < 2 or not TODO_RE.search(clause)):
+        return None  # "Can you help me study?", "I'm stressed about exams": no task details, nothing to do
     if name.lower() in clause.lower():
         result.highlights.append({"text": clause[clause.lower().index(name.lower()):][: len(name)], "kind": "task"})
     if kind in ("exam", "quiz") and not re.match(r"(?:prepare|review|study|revise|ôn)\b", name, re.I):

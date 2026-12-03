@@ -77,3 +77,9 @@ def test_busy_and_study_time_carry_over_a_list_of_days(today):
     assert result.blocked == {0, 1, 2}
     assert parse("3 hours on Monday and Tuesday", today).availability == {0: 3.0, 1: 3.0}
     assert parse("Mỗi ngày 2 tiếng, bận thứ 3 và thứ 5", today, lang="vi").blocked == {1, 3}
+
+
+def test_feelings_and_requests_to_do_the_work_are_not_tasks():
+    from datetime import date
+    for text in ("I'm stressed about exams", "can you write my essay for me"):
+        assert parse(text, date(2026, 10, 26)).tasks == []
