@@ -1,0 +1,2720 @@
+{
+ "version": "80b1b0b",
+ "today": "2026-10-26",
+ "scenarios": [
+  {
+   "id": "N01",
+   "category": "normal",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       1.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0052
+  },
+  {
+   "id": "N02",
+   "category": "normal",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Calculus problem set",
+     "2026-10-29",
+     4.0,
+     "pending"
+    ],
+    [
+     "Physics lab report",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Calculus problem set",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Calculus problem set",
+       1.0
+      ],
+      [
+       "Physics lab report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Physics lab report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Calculus problem set due",
+       0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Physics lab report due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0014
+  },
+  {
+   "id": "N03",
+   "category": "normal",
+   "fr": [
+    "FR-01"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Bài tập giải tích",
+     "2026-10-30",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Bài tập giải tích",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Bài tập giải tích",
+       1.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Hạn nộp Bài tập giải tích",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0011
+  },
+  {
+   "id": "N04",
+   "category": "normal",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Prepare for Midterm exam",
+     "2026-10-30",
+     8.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Prepare for Midterm exam",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Prepare for Midterm exam",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Prepare for Midterm exam",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Midterm exam",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0008
+  },
+  {
+   "id": "N05",
+   "category": "normal",
+   "fr": [
+    "FR-01"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Read chapter 4",
+     "2026-10-28",
+     1.0,
+     "pending"
+    ],
+    [
+     "Finish the programming assignment",
+     "2026-10-30",
+     5.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Read chapter 4",
+       1.0
+      ],
+      [
+       "Finish the programming assignment",
+       1.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Finish the programming assignment",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Read chapter 4 due",
+       0
+      ],
+      [
+       "Finish the programming assignment",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Finish the programming assignment due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.001
+  },
+  {
+   "id": "N06",
+   "category": "normal",
+   "fr": [
+    "FR-01"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Lab report",
+     "2026-10-27",
+     2.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Lab report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Lab report due at 17:00",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0007
+  },
+  {
+   "id": "N07",
+   "category": "normal",
+   "fr": [
+    "FR-01"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Project",
+     "2026-11-06",
+     6.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Project",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Project",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Project",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-11-06",
+     [
+      [
+       "Project due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0006
+  },
+  {
+   "id": "N08",
+   "category": "normal",
+   "fr": [
+    "FR-01"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Lab hóa",
+     "2026-11-01",
+     4.0,
+     "pending"
+    ],
+    [
+     "Slide nhóm môn kinh tế",
+     "2026-11-01",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Lab hóa",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Lab hóa",
+       1.0
+      ],
+      [
+       "Slide nhóm môn kinh tế",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Slide nhóm môn kinh tế",
+       1.0
+      ]
+     ]
+    ],
+    [
+     "2026-11-01",
+     [
+      [
+       "Hạn nộp Lab hóa",
+       0
+      ],
+      [
+       "Hạn nộp Slide nhóm môn kinh tế",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.001
+  },
+  {
+   "id": "B01",
+   "category": "busy calendar",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0007
+  },
+  {
+   "id": "B02",
+   "category": "busy calendar",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Physics lab",
+     "2026-10-29",
+     5.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Physics lab",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Physics lab",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Physics lab",
+       1.0
+      ],
+      [
+       "Physics lab due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0007
+  },
+  {
+   "id": "B03",
+   "category": "busy calendar",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Báo cáo",
+     "2026-10-29",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Báo cáo",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Báo cáo",
+       2.0
+      ],
+      [
+       "Hạn nộp Báo cáo",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0006
+  },
+  {
+   "id": "B04",
+   "category": "busy calendar",
+   "fr": [
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Not enough time for Essay: it needs about 3 h, but only 0 h fit before Fri 30 Oct: there is no study time on those days."
+   ],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0006
+  },
+  {
+   "id": "B05",
+   "category": "busy calendar",
+   "fr": [
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Slides",
+     "2026-10-28",
+     3.0,
+     "pending"
+    ],
+    [
+     "Essay",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Slides",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Slides",
+       1.0
+      ],
+      [
+       "Slides due",
+       0
+      ],
+      [
+       "Essay",
+       1.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay",
+       1.0
+      ],
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0008
+  },
+  {
+   "id": "D01",
+   "category": "deadline pressure",
+   "fr": [
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Not enough time for Prepare for Final exam: it needs about 8 h, but only 2 h fit before Tue 27 Oct."
+   ],
+   "tasks": [
+    [
+     "Prepare for Final exam",
+     "2026-10-27",
+     8.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Prepare for Final exam",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Final exam",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0005
+  },
+  {
+   "id": "D02",
+   "category": "deadline pressure",
+   "fr": [
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Not enough time for Lab report: it needs about 4 h, but only 3 h fit before Wed 28 Oct."
+   ],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-28",
+     6.0,
+     "pending"
+    ],
+    [
+     "Lab report",
+     "2026-10-28",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Essay due",
+       0
+      ],
+      [
+       "Lab report",
+       3.0
+      ],
+      [
+       "Lab report due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0008
+  },
+  {
+   "id": "D03",
+   "category": "deadline pressure",
+   "fr": [
+    "FR-01",
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ],
+    [
+     "Reading",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Reading",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Reading",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ],
+      [
+       "Reading due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0016
+  },
+  {
+   "id": "D04",
+   "category": "deadline pressure",
+   "fr": [
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Không đủ thời gian cho Ôn tập: Thi giữa kỳ: cần khoảng 8 h nhưng chỉ xếp được 4 h trước T4 28/10.",
+    "Không đủ thời gian cho Đồ án: cần khoảng 6 h nhưng chỉ xếp được 4 h trước T5 29/10."
+   ],
+   "tasks": [
+    [
+     "Ôn tập: Thi giữa kỳ",
+     "2026-10-28",
+     8.0,
+     "pending"
+    ],
+    [
+     "Đồ án",
+     "2026-10-29",
+     6.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Ôn tập: Thi giữa kỳ",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Ôn tập: Thi giữa kỳ",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Thi giữa kỳ",
+       0
+      ],
+      [
+       "Đồ án",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Đồ án",
+       2.0
+      ],
+      [
+       "Hạn nộp Đồ án",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0008
+  },
+  {
+   "id": "D05",
+   "category": "deadline pressure",
+   "fr": [
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-29",
+     3.0,
+     "pending"
+    ],
+    [
+     "Slides",
+     "2026-10-29",
+     3.0,
+     "pending"
+    ],
+    [
+     "Lab report",
+     "2026-10-29",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Slides",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Lab report",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Essay due",
+       0
+      ],
+      [
+       "Slides due",
+       0
+      ],
+      [
+       "Lab report due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.001
+  },
+  {
+   "id": "A01",
+   "category": "ambiguous input",
+   "fr": [
+    "FR-03"
+   ],
+   "feasible": null,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "clarification",
+   "warnings": [],
+   "tasks": [
+    [
+     "Calculus problem set",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [],
+   "seconds": 0.0004
+  },
+  {
+   "id": "A02",
+   "category": "ambiguous input",
+   "fr": [
+    "FR-03"
+   ],
+   "feasible": null,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "clarification",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [],
+   "seconds": 0.0003
+  },
+  {
+   "id": "A03",
+   "category": "ambiguous input",
+   "fr": [
+    "FR-03"
+   ],
+   "feasible": null,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "clarification",
+   "warnings": [],
+   "tasks": [
+    [
+     "Bài tập giải tích",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [],
+   "seconds": 0.0004
+  },
+  {
+   "id": "A04",
+   "category": "ambiguous input",
+   "fr": [
+    "FR-03"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Finish report",
+     null,
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Finish report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Finish report",
+       2.0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0006
+  },
+  {
+   "id": "C01",
+   "category": "conflict",
+   "fr": [
+    "FR-03",
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Essay was due Tue 20 Oct, so it can no longer be scheduled."
+   ],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-20",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [],
+   "seconds": 0.0006
+  },
+  {
+   "id": "C02",
+   "category": "conflict",
+   "fr": [
+    "FR-03",
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "These tasks depend on each other in a loop, so that order was ignored: Essay, Slides."
+   ],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     2.0,
+     "pending"
+    ],
+    [
+     "Slides",
+     "2026-10-30",
+     2.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Slides",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ],
+      [
+       "Slides due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0016
+  },
+  {
+   "id": "C03",
+   "category": "conflict",
+   "fr": [
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Not enough time for Lab report: it needs about 5 h, but only 4 h fit before Wed 28 Oct."
+   ],
+   "tasks": [
+    [
+     "Lab report",
+     "2026-10-28",
+     5.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Lab report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Lab report",
+       2.0
+      ],
+      [
+       "Lab report due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0007
+  },
+  {
+   "id": "C04",
+   "category": "conflict",
+   "fr": [
+    "FR-05"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Not enough time for Essay: it needs about 2 h, but only 0 h fit before Wed 28 Oct: there is no study time on those days."
+   ],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-28",
+     2.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-28",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0006
+  },
+  {
+   "id": "R01",
+   "category": "rescheduling",
+   "fr": [
+    "FR-06"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     3.0,
+     "done"
+    ],
+    [
+     "Slides",
+     "2026-10-30",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Slides",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Slides",
+       1.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Slides due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0009
+  },
+  {
+   "id": "R02",
+   "category": "rescheduling",
+   "fr": [
+    "FR-05",
+    "FR-06"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-27",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       2.0
+      ],
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0013
+  },
+  {
+   "id": "R03",
+   "category": "rescheduling",
+   "fr": [
+    "FR-05",
+    "FR-06"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     6.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.001
+  },
+  {
+   "id": "R04",
+   "category": "rescheduling",
+   "fr": [
+    "FR-05",
+    "FR-06"
+   ],
+   "feasible": false,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [
+    "Not enough time for Lab report: it needs about 8 h, but only 6 h fit before Wed 28 Oct."
+   ],
+   "tasks": [
+    [
+     "Lab report",
+     "2026-10-28",
+     8.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Lab report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Lab report",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Lab report",
+       2.0
+      ],
+      [
+       "Lab report due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.001
+  },
+  {
+   "id": "F01",
+   "category": "FR check",
+   "fr": [
+    "FR-04"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ],
+    [
+     "Slides",
+     "2026-10-29",
+     2.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Slides",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-29",
+     [
+      [
+       "Slides due",
+       0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.001
+  },
+  {
+   "id": "F02",
+   "category": "FR check",
+   "fr": [
+    "FR-02"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Essay",
+     "2026-10-30",
+     4.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Essay",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Essay due",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0004
+  },
+  {
+   "id": "F03",
+   "category": "FR check",
+   "fr": [
+    "FR-02"
+   ],
+   "feasible": true,
+   "pass": true,
+   "problems": [],
+   "hard_violations": [],
+   "persisted": true,
+   "intent": "planning",
+   "warnings": [],
+   "tasks": [
+    [
+     "Prepare for Data Structures final",
+     "2026-10-30",
+     2.0,
+     "pending"
+    ],
+    [
+     "Review notes: Data Structures final",
+     "2026-10-29",
+     3.0,
+     "pending"
+    ],
+    [
+     "Practice problems: Data Structures final",
+     "2026-10-29",
+     3.0,
+     "pending"
+    ]
+   ],
+   "schedule": [
+    [
+     "2026-10-26",
+     [
+      [
+       "Review notes: Data Structures final",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-27",
+     [
+      [
+       "Practice problems: Data Structures final",
+       3.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-28",
+     [
+      [
+       "Prepare for Data Structures final",
+       2.0
+      ]
+     ]
+    ],
+    [
+     "2026-10-30",
+     [
+      [
+       "Data Structures final",
+       0
+      ]
+     ]
+    ]
+   ],
+   "seconds": 0.0014
+  }
+ ],
+ "http": {
+  "final_times": [
+   0.05488070007413626,
+   0.01023060001898557,
+   0.02278969995677471,
+   0.010148699977435172,
+   0.009742999915033579,
+   0.010521699907258153,
+   0.010115400073118508,
+   0.036603699903935194,
+   0.011361900018528104,
+   0.009607800049707294,
+   0.010638800100423396,
+   0.009333599940873682,
+   0.013161000097170472,
+   0.009546700050123036,
+   0.011356500093825161,
+   0.010301099973730743,
+   0.00902889994904399,
+   0.010672800010070205,
+   0.010095000034198165,
+   0.0174117999849841,
+   0.00919759995304048,
+   0.02703780005685985,
+   0.010987600078806281,
+   0.017719400115311146,
+   0.010494600050151348,
+   0.01192990003619343,
+   0.010175199946388602,
+   0.009148800047114491,
+   0.02353070001117885,
+   0.011549599934369326,
+   0.00998149998486042,
+   0.009776300052180886,
+   0.04490860004443675,
+   0.011637500021606684,
+   0.010755300056189299,
+   0.010541099938564003,
+   0.010518399998545647,
+   0.011756699997931719,
+   0.010292300023138523,
+   0.01161129993852228,
+   0.008850699989125133,
+   0.010690200026147068,
+   0.009011599933728576,
+   0.010132500086911023,
+   0.010236100060865283,
+   0.03513780003413558,
+   0.036014400073327124,
+   0.012832500040531158,
+   0.012076299986802042,
+   0.0110317999497056,
+   0.009535600082017481,
+   0.011238600010983646,
+   0.009551099967211485,
+   0.009526199894025922,
+   0.00829420005902648,
+   0.011096699978224933,
+   0.009022800019010901,
+   0.011212299927137792,
+   0.011100900010205805,
+   0.011041400022804737,
+   0.0100273999851197,
+   0.009122600080445409,
+   0.009622599929571152,
+   0.013372600078582764,
+   0.012578399968333542,
+   0.010894999955780804,
+   0.009427799959667027,
+   0.009383599972352386,
+   0.008970599970780313,
+   0.013009699992835522,
+   0.013927299994975328,
+   0.010416900040581822,
+   0.010720600024797022,
+   0.00888360000681132,
+   0.009396699955686927,
+   0.01027179998345673,
+   0.009323299978859723,
+   0.029994199983775616,
+   0.010770699940621853,
+   0.010675800032913685,
+   0.010920200031250715,
+   0.012638599961064756,
+   0.011890999972820282,
+   0.010515400092117488,
+   0.010789199965074658,
+   0.012068500043824315,
+   0.010963400010950863,
+   0.011449499987065792,
+   0.013002999941818416,
+   0.011080200085416436,
+   0.014003199990838766,
+   0.013657000032253563,
+   0.013067399966530502,
+   0.01057099993340671,
+   0.02109829999972135,
+   0.012064500013366342,
+   0.010851899976842105,
+   0.009462099988013506,
+   0.01072250003926456
+  ],
+  "all_times": [
+   0.05488070007413626,
+   0.01023060001898557,
+   0.02278969995677471,
+   0.010148699977435172,
+   0.009742999915033579,
+   0.010521699907258153,
+   0.010115400073118508,
+   0.036603699903935194,
+   0.011361900018528104,
+   0.009607800049707294,
+   0.010638800100423396,
+   0.009333599940873682,
+   0.013161000097170472,
+   0.009546700050123036,
+   0.011356500093825161,
+   0.010301099973730743,
+   0.00902889994904399,
+   0.010672800010070205,
+   0.010095000034198165,
+   0.0174117999849841,
+   0.00919759995304048,
+   0.02703780005685985,
+   0.010987600078806281,
+   0.017719400115311146,
+   0.010494600050151348,
+   0.01192990003619343,
+   0.010175199946388602,
+   0.009148800047114491,
+   0.02353070001117885,
+   0.011549599934369326,
+   0.00998149998486042,
+   0.009776300052180886,
+   0.04490860004443675,
+   0.011637500021606684,
+   0.010755300056189299,
+   0.010541099938564003,
+   0.010518399998545647,
+   0.011756699997931719,
+   0.010292300023138523,
+   0.01161129993852228,
+   0.008850699989125133,
+   0.010690200026147068,
+   0.009011599933728576,
+   0.010132500086911023,
+   0.010236100060865283,
+   0.03513780003413558,
+   0.036014400073327124,
+   0.012832500040531158,
+   0.012076299986802042,
+   0.0110317999497056,
+   0.009535600082017481,
+   0.011238600010983646,
+   0.009551099967211485,
+   0.009526199894025922,
+   0.00829420005902648,
+   0.011096699978224933,
+   0.009022800019010901,
+   0.00868520000949502,
+   0.011212299927137792,
+   0.008441900019533932,
+   0.011100900010205805,
+   0.008493699948303401,
+   0.011041400022804737,
+   0.0100273999851197,
+   0.009122600080445409,
+   0.009622599929571152,
+   0.028100800001993775,
+   0.013372600078582764,
+   0.012819599942304194,
+   0.012578399968333542,
+   0.01029420003760606,
+   0.010894999955780804,
+   0.009427799959667027,
+   0.009383599972352386,
+   0.008970599970780313,
+   0.01141409995034337,
+   0.012498200056143105,
+   0.013009699992835522,
+   0.01058020000346005,
+   0.011535999947227538,
+   0.013927299994975328,
+   0.013663399964571,
+   0.011487499927170575,
+   0.010416900040581822,
+   0.010720600024797022,
+   0.00888360000681132,
+   0.009396699955686927,
+   0.01027179998345673,
+   0.009323299978859723,
+   0.029994199983775616,
+   0.01039489998947829,
+   0.010770699940621853,
+   0.010636499966494739,
+   0.010675800032913685,
+   0.011025300016626716,
+   0.010920200031250715,
+   0.009084300021640956,
+   0.012638599961064756,
+   0.009193200035952032,
+   0.011890999972820282,
+   0.009118299931287766,
+   0.010515400092117488,
+   0.009962699958123267,
+   0.010789199965074658,
+   0.010558599955402315,
+   0.012068500043824315,
+   0.009396700072102249,
+   0.010963400010950863,
+   0.009486799943260849,
+   0.011449499987065792,
+   0.011587199987843633,
+   0.013002999941818416,
+   0.02002059994265437,
+   0.011080200085416436,
+   0.010351800010539591,
+   0.014003199990838766,
+   0.03727720002643764,
+   0.013657000032253563,
+   0.010650999960489571,
+   0.013067399966530502,
+   0.01057099993340671,
+   0.02109829999972135,
+   0.012064500013366342,
+   0.010851899976842105,
+   0.009462099988013506,
+   0.01072250003926456
+  ],
+  "runs": [
+   {
+    "scenario": "N01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N04",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N04",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N04",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N05",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N05",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N05",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N06",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N06",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N06",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N07",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N07",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N07",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N08",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N08",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "N08",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B04",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B04",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B04",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B05",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B05",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "B05",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D04",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D04",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D04",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D05",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D05",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "D05",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A04",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A04",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "A04",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C04",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C04",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "C04",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R04",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R04",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "R04",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F01",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F01",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F01",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F02",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F02",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F02",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F03",
+    "repeat": 1,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F03",
+    "repeat": 2,
+    "ok": true,
+    "error": ""
+   },
+   {
+    "scenario": "F03",
+    "repeat": 3,
+    "ok": true,
+    "error": ""
+   }
+  ]
+ },
+ "scale": [
+  {
+   "tasks": 10,
+   "median_s": 0.01334169995971024,
+   "p90_s": 0.030627779988572003,
+   "success": 5,
+   "runs": 5,
+   "violations": 0,
+   "times": [
+    0.011962499935179949,
+    0.01166159997228533,
+    0.01334169995971024,
+    0.041356700006872416,
+    0.01453439996112138
+   ]
+  },
+  {
+   "tasks": 30,
+   "median_s": 0.014761799946427345,
+   "p90_s": 0.015129900025203823,
+   "success": 5,
+   "runs": 5,
+   "violations": 0,
+   "times": [
+    0.014761799946427345,
+    0.015309300040826201,
+    0.014860800001770258,
+    0.01454040000680834,
+    0.014089300064370036
+   ]
+  },
+  {
+   "tasks": 50,
+   "median_s": 0.018566099926829338,
+   "p90_s": 0.021813619928434492,
+   "success": 5,
+   "runs": 5,
+   "violations": 0,
+   "times": [
+    0.018566099926829338,
+    0.01704429998062551,
+    0.01939129992388189,
+    0.02342849993146956,
+    0.01712729991413653
+   ]
+  }
+ ],
+ "public_llm": []
+}
