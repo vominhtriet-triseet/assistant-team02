@@ -182,7 +182,7 @@ def _facts(session: Session) -> list[str]:
         facts.append(t(lang, "Busy on {days}", days=_day_list(list(session.blocked), lang)))
     for task_id, dep in sorted(session.dependencies):
         a, b = _task(session, task_id), _task(session, dep)
-        if a and b:
+        if a and b and "system" not in (a.source, b.source):
             facts.append(t(lang, "{task} comes after {dep}", task=a.title, dep=b.title))
     return facts
 
