@@ -24,6 +24,8 @@ def dropping_model(monkeypatch):
                 conn, _ = sock.accept()
             except (TimeoutError, socket.timeout):
                 continue
+            except OSError:  # the fixture closed the socket while accept() waited
+                return
             conn.recv(65536)
             conn.close()
 
