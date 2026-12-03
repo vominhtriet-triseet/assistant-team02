@@ -165,7 +165,7 @@ def _facts(session: Session) -> list[str]:
     lang = session.lang
     facts = []
     for task in session.tasks:
-        if task.deadline is None:
+        if task.deadline is None or task.source == "system":  # suggestions are not "from you"
             continue
         when = format_day(task.deadline, lang) + (t(lang, " at {time}", time=task.deadline_time) if task.deadline_time else "")
         if task.kind in EXAM_KINDS:
