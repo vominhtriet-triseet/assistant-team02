@@ -143,6 +143,12 @@ class Handler(BaseHTTPRequestHandler):
         self._json(200, {"session_id": session_id, **result})
 
 
+class Server(ThreadingHTTPServer):
+    # The default backlog of 5 makes Windows refuse connections when many students send at once.
+    request_queue_size = 128
+    daemon_threads = True
+
+
 def make_server(host: str = "127.0.0.1", port: int = 8000, db_path: str | None = None) -> ThreadingHTTPServer:
     Handler.db_path = db_path or os.environ.get("ASSISTANT_DB") or DATA_DIR / "assistant.db"
     storage.connect(Handler.db_path).close()  # create the tables now, fail fast on a bad path
@@ -151,7 +157,7 @@ def make_server(host: str = "127.0.0.1", port: int = 8000, db_path: str | None =
     except llm.LLMError as exc:
         print(f"AI provider disabled: {exc}", file=sys.stderr)
         Handler.provider = None
-    return ThreadingHTTPServer((host, port), Handler)
+    return Server((host, port), Handler)
 
 
 def main(argv: list[str] | None = None) -> int:
