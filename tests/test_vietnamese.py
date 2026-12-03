@@ -67,7 +67,8 @@ def test_every_reply_has_a_vietnamese_translation():
     # Texts chosen in a variable before t() is called.
     keys |= {"every day", "weekdays", "weekends",
              "Questions were written by the {name} model from your notes.",
-             "Not enough time for {title}: it needs about {need}, but only {placed} fit before {limit}."}
+             "Not enough time for {title}: it needs about {need}, but only {placed} fit before {limit}.",
+             "Review notes: {topic}", "Practice problems: {topic}"}
     assert sorted(k for k in keys if k not in i18n.VI) == []
 
 

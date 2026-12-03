@@ -94,7 +94,7 @@ class Handler(BaseHTTPRequestHandler):
         return data if isinstance(data, dict) else None
 
     def do_GET(self) -> None:  # noqa: N802 - http.server naming
-        if self.path in ("/", "/index.html"):
+        if self.path.split("?")[0] in ("/", "/index.html"):
             page = UI_DIR / "index.html"
             self._send(200, page.read_bytes(), "text/html; charset=utf-8")
         elif self.path == "/api/health":

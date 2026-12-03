@@ -105,7 +105,7 @@ def build_schedule(
                     template = ("Not enough time for {title}: it needs about {need}, but only {placed} fit before {limit}: "
                                 "there is no study time on those days.")
                 warnings.append(t(lang, template, **values))
-        if task.deadline and task.deadline in plan:
+        if task.deadline and task.deadline in plan and task.source != "system":  # steps the assistant added have no real due date
             plan[task.deadline].append(_event(task, lang))
 
     schedule = [

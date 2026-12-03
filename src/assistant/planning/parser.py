@@ -69,6 +69,7 @@ BLOCKED_RE = re.compile(
     r"\b(?:busy|not free|not available|unavailable|no time|can't study|cannot study|none|no study|day off|off"
     r"|bận|không rảnh|không học|kín lịch|nghỉ)\b", re.I
 )
+EXCEPT_RE = re.compile(r"\b(?:except|apart from|other than|trừ|ngoại trừ)\b", re.I)
 PRIORITY_HIGH = re.compile(r"\b(?:urgent|asap|important|high priority|gấp|quan trọng|khẩn cấp|ưu tiên cao)\b", re.I)
 PRIORITY_LOW = re.compile(r"\b(?:low priority|không gấp|không quan trọng|ưu tiên thấp)\b", re.I)
 SPLIT_RE = re.compile(r",|;|\band\b|\bthen\b|\bbut\b|\bvà\b|\brồi\b|\bnhưng\b|\bcòn\b|\bvới cả\b|\bvới\b", re.I)
@@ -291,7 +292,10 @@ def _parse_availability(segment: str, result: ParseResult, bare_ok: bool) -> tup
         return None
     m = DURATION_RE.search(segment)
     if m and (AVAILABILITY_HINT.search(segment) or bare_ok):
-        for day in _day_scope(segment) or ALL_DAYS:
+        days = _day_scope(segment) or ALL_DAYS
+        if EXCEPT_RE.search(segment):  # "1 hour a day except Sunday"
+            days = ALL_DAYS - _day_scope(segment[EXCEPT_RE.search(segment).end():])
+        for day in days:
             result.availability[day] = _hours(m)
         result.highlights.append({"text": m.group(0).strip(), "kind": "time"})
         return ("hours", _hours(m))

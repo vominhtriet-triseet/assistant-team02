@@ -15,7 +15,7 @@ from assistant.knowledge import STOP, fold
 from assistant.planning.models import Note, Study, Task
 
 START_RE = re.compile(
-    r"^(?:quiz me|test me|kiểm tra tôi|hỏi tôi|đố tôi)(?: on| about| về)?\s+(?P<topic>.+)$"
+    r"^(?:quiz me|test me|kiểm tra tôi|hỏi tôi|đố tôi)(?: on| about| về)?\s+(?P<topic>(?!(?:on|about|về)$).+)$"
     r"|^(?:study|practice|học|ôn tập|ôn|luyện)\s+(?P<topic2>.+)$"
 )
 NOTE_ID_RE = re.compile(r"^(?:note|ghi chú)\s+#?(\d+)$")

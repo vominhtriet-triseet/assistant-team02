@@ -1,3 +1,5 @@
+from datetime import date
+
 import pytest
 
 from assistant import llm
@@ -129,3 +131,37 @@ def test_a_sentence_read_as_one_long_title_goes_to_the_model(session, today):
 def test_model_failure_keeps_the_rule_reading(session, today):
     response = process_request(LONG, session, today=today, provider=FakeProvider(error="offline"))
     assert len(response["tasks"]) == 1 and "Dịch vụ AI không hoạt động" in response["warnings"][0]
+
+
+def test_exam_goal_is_broken_into_ordered_steps(session):
+    reply = process_request("I want to get ready for my Data Structures final next Friday. 3 hours a day.", session, today=date(2026, 10, 26))
+    titles = [task["title"] for task in reply["tasks"]]
+    assert titles == ["Prepare for Data Structures final", "Review notes: Data Structures final", "Practice problems: Data Structures final"]
+    assert sum(task["hours"] for task in reply["tasks"]) == 8
+    order = [b["title"] for d in reply["schedule"] for b in d["blocks"] if not b["event"]]
+    assert order.index("Review notes: Data Structures final") < order.index("Practice problems: Data Structures final") < order.index("Prepare for Data Structures final")
+    # Saying the same goal again does not split it twice.
+    again = process_request("I want to get ready for my Data Structures final next Friday.", session, today=date(2026, 10, 26))
+    assert len(again["tasks"]) == 3 and sum(task["hours"] for task in again["tasks"]) == 8
+
+
+def test_study_time_except_a_day(session):
+    reply = process_request("Essay due next Friday. 1 hour a day except Sunday", session, today=date(2026, 12, 4))
+    assert "1 h of study time on Mon, Tue, Wed, Thu, Fri, Sat" in reply["facts"]
+
+
+def test_show_plan_when_everything_is_done(session):
+    process_request("Essay due Monday. 2 hours a day", session, today=date(2026, 12, 4))
+    reply = process_request("mark essay as done", session, today=date(2026, 12, 4))
+    assert "All your tasks are done" in reply["message"]
+
+
+def test_task_cannot_depend_on_itself(session):
+    process_request("Essay due Monday and slides due Monday", session, today=date(2026, 12, 4))
+    reply = process_request("do essay after essay", session, today=date(2026, 12, 4))
+    assert "itself" in reply["message"] and len(reply["tasks"]) == 2
+
+
+def test_quiz_without_topic_asks_for_one(session):
+    assert process_request("quiz me on", session)["intent"] == "clarification"
+    assert process_request("quiz me", session)["tasks"] == []

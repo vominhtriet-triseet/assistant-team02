@@ -80,6 +80,9 @@ VI = {
         "Hãy cho mình số giờ từng ngày, ví dụ: \"2 tiếng ngày thường, 4 tiếng chủ nhật\".",
     "2 hours on weekdays, 4 hours on Sunday": "2 tiếng ngày thường, 4 tiếng chủ nhật",
     # service: planning
+    "Which topic? For example: quiz me on derivatives.": "Chủ đề nào? Ví dụ: kiểm tra tôi về đạo hàm.",
+    "All your tasks are done. Tell me what to plan next.": "Bạn đã xong mọi việc. Hãy cho tôi biết việc tiếp theo cần lên kế hoạch.",
+    "A task can't come after itself. Name two different tasks.": "Một việc không thể làm sau chính nó. Hãy nêu hai việc khác nhau.",
     "I noted your study time. Now tell me what you need to do and when it is due.":
         "Mình đã ghi nhận thời gian học. Giờ hãy cho mình biết bạn cần làm gì và hạn khi nào.",
     "{note}I found {count} task. One thing is missing before I can schedule anything: how many hours can you study each day?":
@@ -110,6 +113,9 @@ VI = {
     "These tasks depend on each other in a loop, so that order was ignored: {titles}.":
         "Các việc này phụ thuộc vòng tròn vào nhau nên thứ tự đó bị bỏ qua: {titles}.",
     "{task} is planned after {dep} because it depends on it.": "{task} được xếp sau {dep} vì phụ thuộc vào việc đó.",
+    "Broke the goal into steps: {steps}, then {exam}.": "Đã chia mục tiêu thành các bước: {steps}, sau đó {exam}.",
+    "Review notes: {topic}": "Đọc lại ghi chú: {topic}",
+    "Practice problems: {topic}": "Luyện bài tập: {topic}",
     "{title} has no deadline, so it is planned within the next 7 days.": "{title} chưa có hạn nên được xếp trong 7 ngày tới.",
     "{title} was due {date}, so it can no longer be scheduled.": "{title} đã hết hạn {date} nên không xếp lịch được nữa.",
     "the end of the week": "cuối tuần này",

@@ -49,6 +49,10 @@ OFFICE_QUESTION_RE = re.compile(r"\b(?:where|when|open|opens|opening|room|hours|
 PLANNING_HINT_RE = re.compile(r"\b(?:plan|schedule|deadline|due|exam|study|homework|assignment|task"
                               r"|kế hoạch|lịch|hạn|thi|kiểm tra|bài tập|ôn|học|nộp|đồ án|báo cáo|môn)\b")
 MAX_TITLE_WORDS = 8  # rule-read titles longer than this are probably a whole sentence
+# "I want to get ready for my final": a goal, so the exam is broken into study steps (FR-02).
+GOAL_RE = re.compile(r"\b(?:get ready for|be ready for|prepare for|preparing for|want to (?:pass|ace|do well)|my goal"
+                     r"|chuẩn bị (?:cho|thi)|ôn thi|mục tiêu)\b")
+GOAL_STEPS = [("Review notes: {topic}", 3 / 8), ("Practice problems: {topic}", 3 / 8)]  # the exam keeps the last 2/8
 VARIES_RE = re.compile(r"\b(?:changes|varies|depends|different|tùy|thay đổi|khác nhau)\b")
 EXAMPLES = {
     "en": ["I have an essay due Friday", "save note: Derivatives - the derivative of x^2 is 2x #calculus", "Where is the library?", "help"],
@@ -197,7 +201,9 @@ def _plan_response(session: Session, today: date, assumptions: list[str], highli
     if not pending:
         session.awaiting = None
         session.schedule = []
-        message = note or t(lang, "I noted your study time. Now tell me what you need to do and when it is due.")
+        empty = "All your tasks are done. Tell me what to plan next." if session.tasks else (
+            "I noted your study time. Now tell me what you need to do and when it is due.")
+        message = note + t(lang, empty)
         return _response("planning", message, session, assumptions=assumptions, suggestions=EXAMPLES[lang][:1], **common)
 
     if not session.availability:
@@ -277,6 +283,26 @@ def _tasks_from_llm(data: dict, today: date, lang: str) -> tuple[list[Task], flo
     per_day = data.get("hours_per_day")
     per_day = float(per_day) if isinstance(per_day, (int, float)) and 0 < per_day <= 16 else None
     return tasks, per_day
+
+
+def _break_goal(exam: Task, session: Session, today: date, assumptions: list[str]) -> None:
+    """Split an exam goal into review -> practice -> final preparation, each one after the last."""
+    if exam.kind != "exam" or exam.deadline is None or exam.hours < 4 or exam.status == "done":
+        return
+    lang, topic = session.lang, exam_name(exam.title)
+    previous = None
+    for template, share in GOAL_STEPS:
+        step = Task(title=t(lang, template, topic=topic)[:120], kind="review", deadline=exam.last_work_day(),
+                    hours=round(exam.hours * share * 2) / 2, hours_assumed=exam.hours_assumed, source="system")
+        set_priority(step, today, lang)
+        session.add_task(step)
+        if previous:
+            session.dependencies.add((step.id, previous.id))
+        previous = step
+    exam.hours -= sum(round(exam.hours * share * 2) / 2 for _, share in GOAL_STEPS)
+    session.dependencies.add((exam.id, previous.id))
+    assumptions.append(t(lang, "Broke the goal into steps: {steps}, then {exam}.",
+                         steps=", ".join(t(lang, s, topic=topic) for s, _ in GOAL_STEPS), exam=exam.title))
 
 
 # ---------------------------------------------------------------- knowledge (Feature 2)
@@ -445,10 +471,16 @@ def process_request(user_input: str, session: Session | None = None, today: date
     depends = DEPENDS_RE.match(lowered) if len(session.tasks) >= 2 else None
     if depends:
         a, b = _match_task(session, depends.group("a")), _match_task(session, depends.group("b"))
-        if a and b and a.id != b.id:
+        if a and b and a.id == b.id:
+            return _response("planning", t(lang, "A task can't come after itself. Name two different tasks."), session,
+                             suggestions=[t(lang, "Show my plan")])
+        if a and b:
             session.dependencies.add((a.id, b.id))
             return _plan_response(session, today, [], [], note=t(lang, "\"{task}\" will start after \"{dep}\" is finished. ", task=a.title, dep=b.title))
 
+    if re.fullmatch(r"(?:quiz me|test me|kiểm tra tôi|hỏi tôi|đố tôi)(?: on| about| về)?", lowered):
+        return _response("clarification", t(lang, "Which topic? For example: quiz me on derivatives."), session,
+                         suggestions=[t(lang, "Show my notes")])
     start = study.START_RE.match(lowered)
     topic = start and (start.group("topic") or start.group("topic2"))
     if topic and not (DEADLINE_RE.search(topic) or DURATION_RE.search(topic)):
@@ -482,6 +514,8 @@ def process_request(user_input: str, session: Session | None = None, today: date
             session.user_goal = text[:500]
         for task in parsed.tasks:
             session.add_task(task)
+            if task.id and GOAL_RE.search(lowered):  # id 0: the task was already in the plan
+                _break_goal(task, session, today, parsed.assumptions)
         session.availability.update(parsed.availability)
         session.blocked |= parsed.blocked
         response = _plan_response(session, today, parsed.assumptions, parsed.highlights)
