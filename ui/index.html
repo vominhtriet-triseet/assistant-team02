@@ -104,13 +104,15 @@ const L = {
         check: "Check this", sources: "Based on", due: "Due", none: "No deadline", about: "about", estimate: " (estimate)",
         empty: "Tasks you mention will appear here.", notasks: "No tasks yet", saved: "Saved on the server.",
         open: n => `${n} open task${n === 1 ? "" : "s"}.`, done: title => `mark ${title} as done`,
-        resetMsg: "reset", locale: "en-GB", offline: "The assistant server is not reachable. Start it with: python -m assistant serve" },
+        resetMsg: "reset", locale: "en-GB", offline: "The assistant server is not reachable. Start it with: python -m assistant serve",
+        busy: "The server is busy right now. Wait a few seconds and send your message again." },
   vi: { plan: "Kế hoạch nháp", tasks: "Việc cần làm", facts: "Bạn đã cho biết", assumed: "Giả định, hãy kiểm tra", reset: "Làm kế hoạch mới",
         send: "Gửi", who: "Trợ lý", picked: "Đây là những gì mình đọc được từ tin nhắn của bạn:", hours: "Mỗi ngày mấy tiếng?",
         check: "Cần kiểm tra", sources: "Dựa trên", due: "Hạn", none: "Chưa có hạn", about: "khoảng", estimate: " (ước tính)",
         empty: "Việc bạn nhắc tới sẽ hiện ở đây.", notasks: "Chưa có việc nào", saved: "Đã lưu trên máy chủ.",
         open: n => `${n} việc chưa xong.`, done: title => `đánh dấu ${title} là xong`,
-        resetMsg: "làm lại", locale: "vi-VN", offline: "Không kết nối được máy chủ trợ lý. Hãy chạy: python -m assistant serve" },
+        resetMsg: "làm lại", locale: "vi-VN", offline: "Không kết nối được máy chủ trợ lý. Hãy chạy: python -m assistant serve",
+        busy: "Máy chủ đang bận. Đợi vài giây rồi gửi lại tin nhắn nhé." },
 };
 let lang = "en";
 let sessionId = null;
@@ -242,7 +244,14 @@ async function send(text) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify({ message: text, session_id: sessionId }),
     });
-    const data = await res.json();
+    let data;
+    try { data = await res.json(); } catch (e) {
+      // Cloudflare answers rate limits (429) and tunnel or timeout errors (502, 524) with plain text, not JSON.
+      const vi = /[ăâđêôơưàáạảãèéẹẻẽìíịỉĩòóọỏõùúụủũỳýỵỷỹ]/i.test(text);
+      addBot({ message: L[vi ? "vi" : lang].busy }, text);
+      document.getElementById("log").scrollTop = document.getElementById("log").scrollHeight;
+      return;
+    }
     sessionId = data.session_id || sessionId;
     try { localStorage.setItem("sessionId", sessionId); } catch (e) { /* ignore */ }
     if (data.lang) setLang(data.lang);
